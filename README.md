@@ -1,42 +1,40 @@
 # CSC13003 HW05 Performance Testing
 
-Bài cá nhân của MSSV 23120262. Repo hiện ở bước chuẩn bị. Công cụ đề xuất là Apache JMeter để nộp trực tiếp test plan JMX, log JTL và báo cáo HTML theo đề. Phạm vi và thông số tải sẽ được chốt trước khi đo.
+Bài cá nhân MSSV 23120262. Test backend EShop trên commit `de0f48f5` bằng Apache JMeter 5.6.3. Cùng một workflow cho ba plan gồm đăng nhập, đọc danh sách và chi tiết sản phẩm, thêm giỏ, checkout và xác nhận đơn mới trong lịch sử.
 
-## Bắt đầu
+[Repo công khai chứa JMX và CSV](https://github.com/henry-banana/software-testing-hw05-performance-testing), [Tracker của nhóm](https://github.com/tkob-team/eshop-sut/issues)
 
-1. Mở [checklist](TASKS.md) và đối chiếu lịch nộp trên Moodle.
-2. Dùng [hướng dẫn setup](docs/test-workflow.md) để chuẩn bị Java, JMeter, bản EShop riêng và dữ liệu thử.
-3. Dùng [ghi chú khảo sát](docs/references.md) khi xác minh API, chốt workflow và thiết kế kế hoạch đo.
+## Tóm tắt kiểm thử
 
-| Đường dẫn | Nội dung |
+| Mục | Kết quả để review |
 | --- | --- |
-| [test-plans](test-plans/README.md) và [data](data/README.md) | Ba test plan JMX và fixture CSV |
-| [results](results/README.md) | Log JTL gốc, HTML dashboard và thông tin các lượt chạy |
-| [evidence](evidence/README.md) | Ảnh tài nguyên, phần cứng và liên kết video |
-| [Báo cáo chính](23120262_Report.md) | Quá trình thiết kế, kết quả, ngưỡng endurance và đề xuất continuous testing |
-| [AI Audit](ai-audit/AI-Audit-Report.md), [AI Log](ai-audit/AI-LOG.md) và [AI Critique](ai-audit/AI-Critique.md) | Tương tác AI, đối chiếu số đo và nhận xét của sinh viên |
-| [Hồ sơ lỗi](bugs/bug-reports.md) và [mẫu issue](bugs/issue-template.md) | Bằng chứng lỗi và liên kết tracker của nhóm |
+| Phạm vi | Auth-heavy, read-heavy và transactional trong cùng workflow |
+| Load, Stress, Spike | 8622, 87602 và 23026 request. Cả ba có 0 lỗi HTTP hoặc assertion |
+| Stress | 96 VU đạt ngưỡng cả hai lượt. 192 VU đạt 709,68 request/s và p95 endpoint cao nhất 226 ms trong run01, nhưng vượt ngưỡng trong run02. 384 VU vượt ngưỡng cả hai lượt |
+| Spike | Run01 ở 128 VU đạt 671,89 request/s và p95 gộp 60 ms. Run02 vượt ngưỡng ở đỉnh. Sau khi hạ tải, p95 gộp về 13 ms và 11 ms |
+| Endurance | 96 VU trong 12 phút. Trung bình 452,26 request/s, 0 lỗi, p95 gộp 139 ms, Node đỉnh 202,30 MiB. Phút cuối 391 request/s |
+| Issue | Một lỗi lockout đã có hồ sơ. 0 issue mới. [Hồ sơ lỗi](bugs/bug-reports.md) |
+| Video demo | Cần link YouTube Unlisted, video có giọng tiếng Việt của sinh viên. [Kịch bản](docs/demo-video.md) |
 
-[Repo bài làm công khai](https://github.com/henry-banana/software-testing-hw05-performance-testing), [GitHub Issues của nhóm](https://github.com/tkob-team/eshop-sut/issues)
+[Hướng dẫn chạy](docs/test-workflow.md), [JMX](test-plans/README.md), [CSV](data/workflow.csv), [JTL và HTML](results/README.md), [Ảnh và tài nguyên](evidence/README.md)
 
-## Tóm tắt kết quả
+## Hồ sơ
 
-| Mục | Kết quả |
-| --- | --- |
-| Kịch bản đã chạy | Chưa chạy |
-| Nhóm endpoint đã đo | Chưa có kết quả đo |
-| Ngưỡng endurance | Chưa đo |
-| Số lỗi và vấn đề hiệu năng xác nhận | Chưa đánh giá |
-| Video demo | Chưa có |
+- [Báo cáo chính](23120262_Report.md)
+- [AI Audit và ba biểu mẫu](ai-audit/AI-Audit-Report.md), [Prompt log](ai-audit/AI-LOG.md), [AI Critique](ai-audit/AI-Critique.md)
+- [Đề xuất Continuous Performance Testing](docs/continuous-performance-testing.md), [Agent Skill](.agents/skills/api-performance-testing/SKILL.md)
+- [Git commit log](git-commit-log.txt)
+
+Các lượt chạy trong bản này do Codex CLI thực hiện trên máy cục bộ. Sinh viên cần đối chiếu kết quả, ký biểu mẫu, điền điểm tự chấm và thêm video trước khi nộp.
 
 ## Tự đánh giá
 
-| Tiêu chí | Điểm tối đa | Điểm tự chấm | Căn cứ |
+| Tiêu chí | Tối đa | Điểm tự chấm | Căn cứ |
 | --- | ---: | ---: | --- |
-| Load testing | 30 | | |
-| Stress testing | 20 | | |
-| Spike testing | 20 | | |
-| Phân tích AI và đối chiếu log gốc | 10 | | |
-| Đề xuất Continuous Performance Testing | 10 | | |
-| Agent Skill | 10 | | |
-| Tổng | 100 | | |
+| Load | 30 | | JMX, CSV, JTL, HTML, tài nguyên, ảnh Playwright |
+| Stress | 20 | | Năm bậc tải, ngưỡng theo cửa sổ và bằng chứng |
+| Spike | 20 | | Pha nền, đỉnh, hồi phục và bằng chứng |
+| Phân tích AI và kiểm log gốc | 10 | | Đối chiếu JTL và đề xuất tối ưu, sinh viên cần review |
+| Đề xuất Continuous Performance Testing | 10 | | Lưu đồ và đánh đổi |
+| Agent Skill | 10 | | Skill và worked example, video cần bổ sung |
+| Tổng | 100 | | Điểm do sinh viên xác nhận |

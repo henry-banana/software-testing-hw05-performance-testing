@@ -1,51 +1,43 @@
 # Checklist HW05
 
-## 1. Chốt phạm vi và môi trường
+## Phạm vi và môi trường
 
-- [ ] Xem deadline và giới hạn tải tệp trên Moodle. Đọc lại slide performance testing và rubric HW05.
-- [ ] Đối chiếu với thành viên nhóm, ghi workflow đã chọn và mapping ba nhóm API auth-heavy, read-heavy, transactional. Ba kịch bản dùng chung một workflow.
-- [ ] Cross-review thiết kế với thành viên nhóm. Ghi phản hồi, phần chỉnh sửa và lý do giữ hoặc đổi quyết định.
-- [ ] Chốt remote và commit SUT, chạy backend trên bản thử riêng, ghi phiên bản Node.js, Java, JMeter và hostname. Kiểm thử nhanh API đọc và các bước workflow với dữ liệu tổng hợp.
-- [ ] Tạo CSV cho tài khoản, sản phẩm và dữ liệu đơn hàng cần dùng. Xác minh account tồn tại, cách gán tài khoản cho VU, cách reset khóa đăng nhập, giỏ hàng và SQLite giữa các lượt chạy.
+- [ ] Xác nhận deadline, giới hạn tệp trên Moodle và đối chiếu slide môn học.
+- [x] Dùng workflow đặt hàng và xác nhận orderId mới trong lịch sử, đủ ba nhóm API.
+- [x] Đối chiếu với luồng search và checkout của Phúc Hoàng. [Căn cứ](docs/references.md)
+- [ ] Chốt phạm vi với cả nhóm, lưu phản hồi cross-review.
+- [x] Ghim EShop commit, chạy backend riêng, kiểm Node, Java và JMeter. Sửa native SQLite và dùng Java 21.
+- [x] Chuẩn bị 384 tài khoản tổng hợp, xử lý identity theo VU và reset bằng restart. [CSV và cách chạy](data/README.md)
 
-## 2. Task 1. Thiết kế và đo
+## Task 1
 
-- [ ] Ghi từng tương tác AI về workflow, CSV, assertion, think-time, ramp-up, thời lượng và VU. Sinh lần lượt Load, Stress và Spike.
-- [ ] Sinh viên review và sửa từng plan. Ghi lỗi hoặc thiếu sót, nguyên nhân và thay đổi. Kiểm response code, dữ liệu nghiệp vụ, token, dữ liệu tạo đơn và cách dừng vòng lặp sau bước lỗi.
-- [ ] Đặt ba tên plan theo mẫu `23120262_{ScenarioType}_{YYYYMMDD}.jmx`. Chọn ba listener hoặc report view khác loại nhau, mỗi plan một loại.
-- [ ] Chạy smoke nhỏ trên từng plan. Xác nhận đủ ba nhóm endpoint, không gửi lại request ghi khi kết quả chưa rõ, fixture đủ và JTL có thể tạo dashboard HTML.
-- [ ] Chạy Load với tải đại diện và giai đoạn ổn định. Lưu nguyên JTL, cả thư mục HTML và ảnh JMeter cùng tài nguyên tiến trình backend trong một khung.
-- [ ] Chạy Stress theo các bậc tăng. Lưu cùng bộ bằng chứng và ghi bậc bắt đầu vượt ngưỡng đã định hoặc giới hạn đã thử.
-- [ ] Chạy Spike với tải nền, tăng nhanh, hạ và quan sát hồi phục. Lưu cùng bộ bằng chứng và ghi thời gian hồi phục nếu đo được.
-- [ ] Nếu Stress hoặc Spike làm khóa tài khoản, ghi kết quả quan sát và reset giữa các lượt. Tách lỗi thật khỏi sai CSV, assertion, quá tải máy phát tải hoặc lockout theo đặc tả.
-- [ ] Đo thêm endurance trong khoảng 10 đến 15 phút ở tải duy trì. Chọn mức dựa trên các bậc đã thử, ghi RPS ổn định cao nhất đã xác nhận, p95, tỷ lệ lỗi, CPU, đỉnh và xu hướng RAM. Nếu chưa chạm giới hạn, ghi mức cao nhất đã xác minh và giới hạn phép đo.
-- [ ] Lưu ảnh dxdiag hoặc tương đương và bảng thông số. Đối chiếu hostname với máy đã dùng ở bài trước.
-- [ ] Ghi lỗi thực tế có bằng chứng lên GitHub Issues của nhóm. Tra trùng, gắn liên kết và lưu ảnh trang issue. Chỉ tính vấn đề hiệu năng có căn cứ; báo lỗi hiệu năng là phần khuyến khích.
-- [ ] Quay demo tổng ít nhất 6 phút, tự thuyết minh tiếng Việt, JMeter và màn hình tài nguyên cùng khung. Có thể chia clip theo scenario. Kiểm link YouTube Unlisted.
+- [x] Ghi từng bước Codex thiết kế, chọn tham số và chuẩn bị fixture. Đối chiếu hai lần smoke lỗi rồi chạy thành công 1194 request qua sáu sampler.
+- [x] Sinh ba JMX chung workflow, đúng tên và ba loại listener. Commit riêng từng plan.
+- [x] Đo Load, Stress, Spike và kiểm JTL khớp số mẫu, số lỗi với dashboard.
+- [x] Đo endurance 96 VU, giữ cửa sổ plateau 12 phút, đối chiếu p95 và tài nguyên theo thời gian.
+- [x] Tái hiện và xác minh reset lockout ngoài workload trên tài khoản thử. Đối chiếu issue đã có #280.
+- [x] Thu CPU, RAM theo PID, lập bảng phần cứng, chụp Playwright khi các process đang chạy và chụp bản xem dữ liệu DxDiag. [Bằng chứng](evidence/README.md)
+- [x] Đối chiếu hostname với đầu ra terminal HW04 của sinh viên.
+- [ ] Sinh viên tự review ba plan, tham số và kết quả, ghi chỉnh sửa hoặc căn cứ chấp nhận.
+- [ ] Quay demo thật ít nhất 6 phút, tiếng Việt, JMeter và màn hình tài nguyên cùng khung. Đăng YouTube Unlisted và thêm link.
 
-## 3. Task 2. Phân tích và phản biện AI
+## Task 2
 
-- [ ] Đưa các JTL gốc cho AI phân tích và đề xuất ngưỡng. Lưu prompt, đầu ra và phạm vi dữ liệu AI sử dụng.
-- [ ] Tự tính lại hoặc kiểm độc lập số mẫu, p95, throughput và tỷ lệ lỗi theo scenario, sampler và khoảng thời gian. Đối chiếu sample request và sample transaction để tránh đếm hai lần.
-- [ ] Với mỗi hiểu sai thực tế, ghi nhận định gốc, giá trị đúng, JTL, sampler, khoảng thời gian, cách tính và nguyên nhân. Rà soát nhận định thay vì tạo lỗi AI giả.
-- [ ] Phân loại từng đề xuất tối ưu AI là khả thi hay hallucinated. Dẫn bằng chứng từ SUT, giải thích cơ chế và điều kiện áp dụng.
+- [x] Dùng Codex phân tích raw JTL và dashboard. Kiểm độc lập số mẫu, p95, tỷ lệ lỗi, RPS và phạm vi percentile.
+- [x] Giữ nhận định AI và giải thích lỗi nhãn `pct1ResTime`, phạm vi cửa sổ và vai trò của p95 theo pha.
+- [x] Đánh giá bốn đề xuất tối ưu theo mã và tài liệu của SUT. [Đối chiếu](ai-audit/AI-Analysis-Review.md)
+- [ ] Sinh viên tự đọc lại raw log, chỉnh phần nhận xét và viết AI Critique 200 đến 300 từ của mình.
 
-## 4. Task 3. Đề xuất Continuous Performance Testing
+## Task 3 và Agent Skill
 
-- [ ] Vẽ flowchart từ commit SUT, điều kiện chọn chạy, đo trên baseline tương đương, so p95, chạy xác nhận và báo regression.
-- [ ] Nêu cách giảm nhiễu và đánh đổi giữa chi phí, độ bao phủ và cảnh báo sai. Ghi đề xuất trong kết luận báo cáo chính.
+- [x] Đề xuất pipeline theo dõi commit, trigger, cặp baseline/candidate, p95 và xử lý nhiễu.
+- [x] Viết Agent Skill dùng lại và kiểm cú pháp. Ghi worked example từ smoke thật.
+- [ ] Quay đoạn demo sử dụng skill cho một nhóm endpoint hoàn chỉnh. Có thể gộp trong video Task 1 và ghi mốc thời gian.
 
-## 5. Agent Skill
+## Hồ sơ và nộp bài
 
-- [ ] Viết skill dùng lại được cho API khác. Đầu vào gồm workflow, môi trường và ngưỡng. Đầu ra gồm thiết kế tải, hướng dẫn thu log và checklist kiểm số liệu.
-- [ ] Dùng skill cho một nhóm endpoint hoàn chỉnh và có đoạn video minh họa từ đầu đến cuối. Gắn link trong báo cáo và README.
-
-## 6. Commit, hồ sơ và nộp bài
-
-- [ ] Commit tách theo bước thực tế như setup, fixture, từng plan, thực thi, phân tích AI, đề xuất và Agent Skill. Trích xuất `git-commit-log.txt` khi hoàn tất.
-- [ ] Hoàn thiện báo cáo chính, phụ lục AI Audit có tên công cụ, ngày giờ, prompt và output của từng tương tác, và AI Critique 200 đến 300 từ do sinh viên viết. Xuất PDF tương ứng cho cả ba.
-- [ ] Điền ba [biểu mẫu AI-03, AI-04 và AI-05](ai-audit/AI-Audit-Report.md#biểu-mẫu-tiếng-việt) theo thực tế, rà các mục cần chữ ký và xuất PDF cùng bộ hồ sơ theo cách đã dùng ở HW04.
-- [ ] Cập nhật README với đúng rubric 30, 20, 20, 10, 10, 10. Ghi kịch bản đã chạy, nhóm endpoint, ngưỡng endurance bằng số, số issue và link demo.
-- [ ] Đưa JMX và CSV tổng hợp lên repo công khai. Thử liên kết repo, issue, báo cáo và video.
-- [ ] Đóng gói `23120262_HW05_AI_Performance_<SelfAssessedGrade>.zip`. Kiểm sau khi giải nén có đủ báo cáo MD và PDF, README, link repo, ba JMX, CSV, ba JTL gốc, ba thư mục HTML, bằng chứng phần cứng và tài nguyên, hồ sơ lỗi nếu có, link video, log Git, và skill nếu thực hiện. Kèm bằng chứng endurance.
-- [ ] Kiểm giới hạn dung lượng và deadline trên Moodle rồi nộp. Chuẩn bị giải thích cách đo, số liệu gốc và phần review nếu được gọi vấn đáp 5 đến 7 phút.
+- [x] Công khai JMX, CSV, runner và skill. Commit theo bước, xuất Git log.
+- [x] Có báo cáo, AI Audit, prompt log, bản nháp AI Critique và ba mẫu tiếng Việt. Đã xuất sáu PDF review và đóng gói ZIP review có JTL kiểm SHA256.
+- [ ] Rà điền, xác nhận phần sinh viên trong AI Audit, chốt cấp AI và ký các biểu mẫu.
+- [ ] Điền điểm tự chấm, link video và dùng PDF đã rà. Nén lại thành `23120262_HW05_AI_Performance_<SelfAssessedGrade>.zip`.
+- [ ] Giải nén và kiểm đủ hồ sơ. Nộp Moodle theo hạn hiển thị và chuẩn bị vấn đáp 5 đến 7 phút.

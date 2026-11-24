@@ -13,3 +13,13 @@ Quay khoảng 7 phút. Mở PowerShell hoặc JMeter cạnh Task Manager. Chọn
 | 6:30 đến 7:00 | Một nhận định AI đã kiểm lại từ JTL, một đề xuất khả thi và điểm còn giới hạn |
 
 Nếu quay lượt mới, nói rõ đâu là lượt demo và đâu là số liệu trong báo cáo. Để video ở chế độ YouTube Unlisted. Ghi link và mốc minh họa skill vào README và báo cáo. Chụp riêng ba ảnh trong lúc mỗi lượt Load, Stress, Spike chạy và một ảnh dxdiag để nộp cùng hồ sơ.
+
+## Dùng lại bộ chụp Playwright
+
+Ảnh có sẵn trong [thư mục bằng chứng](../evidence/README.md). Để chụp lại, cài package `playwright` ở thư mục công cụ và trỏ `HW05_PLAYWRIGHT_ROOT` vào thư mục chứa `node_modules`. Chạy runner trong một terminal và script chụp trong terminal khác. Ví dụ với Load, script đợi đến khoảng giây 38 rồi chụp đầu ra CLI và số liệu từ hai tiến trình còn chạy.
+
+```powershell
+node scripts/capture_evidence.mjs run results/load/demo-load evidence/load-demo.png 38
+```
+
+Máy cần Chrome. Ảnh Playwright lấy từ stdout của JMeter và mẫu CPU/RAM theo PID. Khi thu video, có thể dùng Task Manager bên cạnh cửa sổ đang hiển thị JMeter.
