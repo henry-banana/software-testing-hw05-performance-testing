@@ -1,0 +1,18 @@
+a063d85 2026-11-24T12:30:12+07:00 Initial commit
+4a07b5d 2026-11-24T13:48:34+07:00 Set up HW05 performance testing submission
+4519a68 2026-11-24T13:56:55+07:00 Prepare isolated EShop fixture and JMeter runner
+520eeb7 2026-11-24T13:56:55+07:00 Add Load JMeter plan for order workflow
+ba7aef6 2026-11-24T13:56:55+07:00 Add Stress JMeter plan for order workflow
+382b826 2026-11-24T13:56:55+07:00 Add Spike JMeter plan for order workflow
+1650404 2026-11-24T13:56:55+07:00 Verify JTL samples and window metrics independently
+3b3fee1 2026-11-24T14:03:35+07:00 Document the verified workflow and lockout checks
+856ff6f 2026-11-24T14:03:36+07:00 Propose commit-triggered performance regression checks
+343068f 2026-11-24T14:03:36+07:00 Add reusable API performance testing skill and demo outline
+2302441 2026-11-24T14:06:57+07:00 Preserve original JTL bytes and verify each endurance minute
+711c81e 2026-11-24T14:18:06+07:00 Record load performance run and JMeter evidence
+7344563 2026-11-24T14:18:07+07:00 Record stress performance run and JMeter evidence
+59f320e 2026-11-24T14:18:08+07:00 Record spike performance run and JMeter evidence
+6c970f1 2026-11-24T14:18:09+07:00 Record endurance performance run and JMeter evidence
+be020e8 2026-11-24T14:18:46+07:00 Audit AI interactions and verify percentile interpretation
+0a50bd1 2026-11-24T14:23:27+07:00 Capture live performance and hardware evidence with Playwright
+dffd9af 2026-11-24T14:23:27+07:00 Assemble HW05 performance report and review packaging
