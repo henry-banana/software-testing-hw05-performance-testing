@@ -1,0 +1,1314 @@
+2026-11-24 13:55:17,602 INFO o.a.j.u.JMeterUtils: Setting Locale to en_US
+2026-11-24 13:55:17,620 INFO o.a.j.JMeter: Loading user properties from: C:\Users\tdtho\AppData\Local\Temp\csc13003-hw05-23120262\tools\apache-jmeter-5.6.3\bin\user.properties
+2026-11-24 13:55:17,621 INFO o.a.j.JMeter: Loading system properties from: C:\Users\tdtho\AppData\Local\Temp\csc13003-hw05-23120262\tools\apache-jmeter-5.6.3\bin\system.properties
+2026-11-24 13:55:17,621 INFO o.a.j.JMeter: Setting JMeter property: fixture=D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\data\workflow.csv
+2026-11-24 13:55:17,621 INFO o.a.j.JMeter: Setting JMeter property: jmeter.save.saveservice.output_format=csv
+2026-11-24 13:55:17,628 INFO o.a.j.JMeter: Setting JMeter property: jmeter.save.saveservice.print_field_names=true
+2026-11-24 13:55:17,628 INFO o.a.j.JMeter: Setting JMeter property: jmeter.save.saveservice.assertion_results_failure_message=true
+2026-11-24 13:55:17,628 INFO o.a.j.JMeter: Setting JMeter property: jmeter.save.saveservice.timestamp_format=ms
+2026-11-24 13:55:17,628 INFO o.a.j.JMeter: Setting JMeter property: httpclient4.retrycount=0
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: java.version=21.0.10
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: os.version=10.0
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-24 13:55:17,633 INFO o.a.j.JMeter: Max memory     =805306368
+2026-11-24 13:55:17,634 INFO o.a.j.JMeter: Available Processors =16
+2026-11-24 13:55:17,639 INFO o.a.j.JMeter: Default Locale=English (United States)
+2026-11-24 13:55:17,639 INFO o.a.j.JMeter: JMeter  Locale=English (United States)
+2026-11-24 13:55:17,639 INFO o.a.j.JMeter: JMeterHome=C:\Users\tdtho\AppData\Local\Temp\csc13003-hw05-23120262\tools\apache-jmeter-5.6.3
+2026-11-24 13:55:17,639 INFO o.a.j.JMeter: user.dir  =D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing
+2026-11-24 13:55:17,640 INFO o.a.j.JMeter: PWD       =D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing
+2026-11-24 13:55:17,641 INFO o.a.j.JMeter: IP: 192.168.1.226 Name: tdthoa FullName: tdthoa
+2026-11-24 13:55:17,648 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\html'
+2026-11-24 13:55:17,650 INFO o.a.j.s.FileServer: Default base='D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing'
+2026-11-24 13:55:17,652 INFO o.a.j.s.FileServer: Set new base='D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\test-plans'
+2026-11-24 13:55:17,861 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-24 13:55:17,885 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-24 13:55:17,887 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-24 13:55:17,891 INFO o.a.j.s.SaveService: Loading file: D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\test-plans\23120262_Stress_20261124.jmx
+2026-11-24 13:55:17,981 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-24 13:55:17,981 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-24 13:55:17,981 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-24 13:55:17,981 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-24 13:55:17,981 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-24 13:55:17,981 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-24 13:55:18,081 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-24 13:55:18,087 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-11-24 13:55:18,088 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\stress.jtl
+2026-11-24 13:55:18,088 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Users\tdtho\AppData\Local\Temp\csc13003-hw05-23120262\tools\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-11-24 13:55:18,089 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-11-24 13:55:18,094 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-11-24 13:55:18,095 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-11-24 13:55:18,095 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-11-24 13:55:18,096 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-11-24 13:55:18,096 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-11-24 13:55:18,096 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-11-24 13:55:18,096 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-11-24 13:55:18,097 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-11-24 13:55:18,099 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-11-24 13:55:18,107 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,107 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,108 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,108 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,108 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,108 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,108 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,109 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,109 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,109 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-24 13:55:18,111 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-24 13:55:18,111 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-11-24 13:55:18,111 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-11-24 13:55:18,111 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-24 13:55:18,111 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-11-24 13:55:18,111 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-11-24 13:55:18,125 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-24 13:55:18,126 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-24 13:55:18,126 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-24 13:55:18,132 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-24 13:55:18,133 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-24 13:55:18,378 INFO o.a.j.JMeter: Running test (1795503318378)
+2026-11-24 13:55:18,395 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : stress-01-add016
+2026-11-24 13:55:18,395 INFO o.a.j.e.StandardJMeterEngine: Starting 16 threads for group stress-01-add016.
+2026-11-24 13:55:18,395 INFO o.a.j.e.StandardJMeterEngine: Thread will start next loop on error
+2026-11-24 13:55:18,395 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=16 ramp-up=6 delayedStart=false
+2026-11-24 13:55:18,404 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-1
+2026-11-24 13:55:18,410 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-24 13:55:18,411 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : stress-02-add032
+2026-11-24 13:55:18,411 INFO o.a.j.e.StandardJMeterEngine: Starting 32 threads for group stress-02-add032.
+2026-11-24 13:55:18,411 INFO o.a.j.e.StandardJMeterEngine: Thread will start next loop on error
+2026-11-24 13:55:18,411 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=32 ramp-up=6 delayedStart=false
+2026-11-24 13:55:18,431 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2026-11-24 13:55:18,431 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : stress-03-add048
+2026-11-24 13:55:18,431 INFO o.a.j.e.StandardJMeterEngine: Starting 48 threads for group stress-03-add048.
+2026-11-24 13:55:18,431 INFO o.a.j.e.StandardJMeterEngine: Thread will start next loop on error
+2026-11-24 13:55:18,431 INFO o.a.j.t.ThreadGroup: Starting thread group... number=3 threads=48 ramp-up=6 delayedStart=false
+2026-11-24 13:55:18,455 INFO o.a.j.t.ThreadGroup: Started thread group number 3
+2026-11-24 13:55:18,455 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 4 : stress-04-add096
+2026-11-24 13:55:18,455 INFO o.a.j.e.StandardJMeterEngine: Starting 96 threads for group stress-04-add096.
+2026-11-24 13:55:18,455 INFO o.a.j.e.StandardJMeterEngine: Thread will start next loop on error
+2026-11-24 13:55:18,455 INFO o.a.j.t.ThreadGroup: Starting thread group... number=4 threads=96 ramp-up=6 delayedStart=false
+2026-11-24 13:55:18,522 INFO o.a.j.t.ThreadGroup: Started thread group number 4
+2026-11-24 13:55:18,522 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 5 : stress-05-add192
+2026-11-24 13:55:18,522 INFO o.a.j.e.StandardJMeterEngine: Starting 192 threads for group stress-05-add192.
+2026-11-24 13:55:18,522 INFO o.a.j.e.StandardJMeterEngine: Thread will start next loop on error
+2026-11-24 13:55:18,522 INFO o.a.j.t.ThreadGroup: Starting thread group... number=5 threads=192 ramp-up=6 delayedStart=false
+2026-11-24 13:55:18,642 INFO o.a.j.t.ThreadGroup: Started thread group number 5
+2026-11-24 13:55:18,643 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-24 13:55:18,777 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-2
+2026-11-24 13:55:19,153 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-3
+2026-11-24 13:55:19,526 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-4
+2026-11-24 13:55:19,899 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-5
+2026-11-24 13:55:20,275 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-6
+2026-11-24 13:55:20,656 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-7
+2026-11-24 13:55:21,034 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-8
+2026-11-24 13:55:21,034 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = tdthoa
+2026-11-24 13:55:21,034 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-24 13:55:21,034 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-24 13:55:21,034 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-24 13:55:21,034 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-24 13:55:21,034 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-24 13:55:21,409 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-9
+2026-11-24 13:55:21,785 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-10
+2026-11-24 13:55:22,161 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-11
+2026-11-24 13:55:22,534 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-12
+2026-11-24 13:55:22,909 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-13
+2026-11-24 13:55:23,284 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-14
+2026-11-24 13:55:23,660 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-15
+2026-11-24 13:55:24,040 INFO o.a.j.t.JMeterThread: Thread started: stress-01-add016 1-16
+2026-11-24 13:55:30,057 INFO o.a.j.r.Summariser: summary +    733 in 00:00:12 =   62.8/s Avg:     4 Min:     0 Max:    58 Err:     0 (0.00%) Active: 16 Started: 16 Finished: 0
+2026-11-24 13:55:58,420 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-1
+2026-11-24 13:55:58,613 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-2
+2026-11-24 13:55:58,804 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-3
+2026-11-24 13:55:58,991 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-4
+2026-11-24 13:55:59,190 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-5
+2026-11-24 13:55:59,364 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-6
+2026-11-24 13:55:59,551 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-7
+2026-11-24 13:55:59,737 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-8
+2026-11-24 13:55:59,926 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-9
+2026-11-24 13:56:00,112 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-10
+2026-11-24 13:56:00,112 INFO o.a.j.r.Summariser: summary +   2802 in 00:00:30 =   93.2/s Avg:     3 Min:     0 Max:    35 Err:     0 (0.00%) Active: 26 Started: 26 Finished: 0
+2026-11-24 13:56:00,112 INFO o.a.j.r.Summariser: summary =   3535 in 00:00:42 =   84.7/s Avg:     3 Min:     0 Max:    58 Err:     0 (0.00%)
+2026-11-24 13:56:00,300 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-11
+2026-11-24 13:56:00,491 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-12
+2026-11-24 13:56:00,677 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-13
+2026-11-24 13:56:00,863 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-14
+2026-11-24 13:56:01,051 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-15
+2026-11-24 13:56:01,239 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-16
+2026-11-24 13:56:01,425 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-17
+2026-11-24 13:56:01,613 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-18
+2026-11-24 13:56:01,816 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-19
+2026-11-24 13:56:01,990 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-20
+2026-11-24 13:56:02,177 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-21
+2026-11-24 13:56:02,361 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-22
+2026-11-24 13:56:02,581 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-23
+2026-11-24 13:56:02,754 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-24
+2026-11-24 13:56:02,940 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-25
+2026-11-24 13:56:03,128 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-26
+2026-11-24 13:56:03,317 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-27
+2026-11-24 13:56:03,504 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-28
+2026-11-24 13:56:03,695 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-29
+2026-11-24 13:56:03,878 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-30
+2026-11-24 13:56:04,066 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-31
+2026-11-24 13:56:04,255 INFO o.a.j.t.JMeterThread: Thread started: stress-02-add032 2-32
+2026-11-24 13:56:30,019 INFO o.a.j.r.Summariser: summary +   7980 in 00:00:30 =  266.8/s Avg:     4 Min:     0 Max:    42 Err:     0 (0.00%) Active: 48 Started: 48 Finished: 0
+2026-11-24 13:56:30,021 INFO o.a.j.r.Summariser: summary =  11515 in 00:01:12 =  160.7/s Avg:     3 Min:     0 Max:    58 Err:     0 (0.00%)
+2026-11-24 13:56:38,441 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-1
+2026-11-24 13:56:38,566 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-2
+2026-11-24 13:56:38,691 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-3
+2026-11-24 13:56:38,817 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-4
+2026-11-24 13:56:38,956 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-5
+2026-11-24 13:56:39,065 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-6
+2026-11-24 13:56:39,190 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-7
+2026-11-24 13:56:39,316 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-8
+2026-11-24 13:56:39,440 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-9
+2026-11-24 13:56:39,565 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-10
+2026-11-24 13:56:39,698 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-11
+2026-11-24 13:56:39,816 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-12
+2026-11-24 13:56:39,940 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-13
+2026-11-24 13:56:40,066 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-14
+2026-11-24 13:56:40,191 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-15
+2026-11-24 13:56:40,317 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-16
+2026-11-24 13:56:40,463 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-17
+2026-11-24 13:56:40,581 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-18
+2026-11-24 13:56:40,706 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-19
+2026-11-24 13:56:40,831 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-20
+2026-11-24 13:56:40,956 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-21
+2026-11-24 13:56:41,082 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-22
+2026-11-24 13:56:41,206 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-23
+2026-11-24 13:56:41,347 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-24
+2026-11-24 13:56:41,456 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-25
+2026-11-24 13:56:41,581 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-26
+2026-11-24 13:56:41,706 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-27
+2026-11-24 13:56:41,831 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-28
+2026-11-24 13:56:41,957 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-29
+2026-11-24 13:56:42,082 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-30
+2026-11-24 13:56:42,212 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-31
+2026-11-24 13:56:42,330 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-32
+2026-11-24 13:56:42,456 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-33
+2026-11-24 13:56:42,566 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-34
+2026-11-24 13:56:42,692 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-35
+2026-11-24 13:56:42,817 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-36
+2026-11-24 13:56:42,940 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-37
+2026-11-24 13:56:43,066 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-38
+2026-11-24 13:56:43,201 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-39
+2026-11-24 13:56:43,315 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-40
+2026-11-24 13:56:43,443 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-41
+2026-11-24 13:56:43,567 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-42
+2026-11-24 13:56:43,690 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-43
+2026-11-24 13:56:43,818 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-44
+2026-11-24 13:56:43,941 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-45
+2026-11-24 13:56:44,070 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-46
+2026-11-24 13:56:44,190 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-47
+2026-11-24 13:56:44,315 INFO o.a.j.t.JMeterThread: Thread started: stress-03-add048 3-48
+2026-11-24 13:57:00,004 INFO o.a.j.r.Summariser: summary +  13209 in 00:00:30 =  440.5/s Avg:     6 Min:     0 Max:    65 Err:     0 (0.00%) Active: 96 Started: 96 Finished: 0
+2026-11-24 13:57:00,006 INFO o.a.j.r.Summariser: summary =  24724 in 00:01:42 =  243.3/s Avg:     5 Min:     0 Max:    65 Err:     0 (0.00%)
+2026-11-24 13:57:18,456 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-1
+2026-11-24 13:57:18,550 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-2
+2026-11-24 13:57:18,613 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-3
+2026-11-24 13:57:18,676 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-4
+2026-11-24 13:57:18,738 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-5
+2026-11-24 13:57:18,814 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-6
+2026-11-24 13:57:18,878 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-7
+2026-11-24 13:57:18,924 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-8
+2026-11-24 13:57:18,988 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-9
+2026-11-24 13:57:19,051 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-10
+2026-11-24 13:57:19,115 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-11
+2026-11-24 13:57:19,175 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-12
+2026-11-24 13:57:19,238 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-13
+2026-11-24 13:57:19,314 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-14
+2026-11-24 13:57:19,361 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-15
+2026-11-24 13:57:19,425 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-16
+2026-11-24 13:57:19,487 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-17
+2026-11-24 13:57:19,550 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-18
+2026-11-24 13:57:19,612 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-19
+2026-11-24 13:57:19,689 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-20
+2026-11-24 13:57:19,737 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-21
+2026-11-24 13:57:19,799 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-22
+2026-11-24 13:57:19,862 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-23
+2026-11-24 13:57:19,925 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-24
+2026-11-24 13:57:19,989 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-25
+2026-11-24 13:57:20,049 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-26
+2026-11-24 13:57:20,112 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-27
+2026-11-24 13:57:20,175 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-28
+2026-11-24 13:57:20,237 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-29
+2026-11-24 13:57:20,300 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-30
+2026-11-24 13:57:20,361 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-31
+2026-11-24 13:57:20,425 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-32
+2026-11-24 13:57:20,488 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-33
+2026-11-24 13:57:20,551 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-34
+2026-11-24 13:57:20,613 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-35
+2026-11-24 13:57:20,675 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-36
+2026-11-24 13:57:20,739 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-37
+2026-11-24 13:57:20,800 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-38
+2026-11-24 13:57:20,863 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-39
+2026-11-24 13:57:20,925 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-40
+2026-11-24 13:57:20,991 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-41
+2026-11-24 13:57:21,051 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-42
+2026-11-24 13:57:21,103 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-43
+2026-11-24 13:57:21,175 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-44
+2026-11-24 13:57:21,238 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-45
+2026-11-24 13:57:21,317 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-46
+2026-11-24 13:57:21,367 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-47
+2026-11-24 13:57:21,430 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-48
+2026-11-24 13:57:21,494 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-49
+2026-11-24 13:57:21,565 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-50
+2026-11-24 13:57:21,628 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-51
+2026-11-24 13:57:21,690 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-52
+2026-11-24 13:57:21,753 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-53
+2026-11-24 13:57:21,816 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-54
+2026-11-24 13:57:21,875 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-55
+2026-11-24 13:57:21,942 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-56
+2026-11-24 13:57:22,004 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-57
+2026-11-24 13:57:22,067 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-58
+2026-11-24 13:57:22,128 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-59
+2026-11-24 13:57:22,206 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-60
+2026-11-24 13:57:22,254 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-61
+2026-11-24 13:57:22,317 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-62
+2026-11-24 13:57:22,378 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-63
+2026-11-24 13:57:22,440 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-64
+2026-11-24 13:57:22,503 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-65
+2026-11-24 13:57:22,565 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-66
+2026-11-24 13:57:22,634 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-67
+2026-11-24 13:57:22,691 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-68
+2026-11-24 13:57:22,754 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-69
+2026-11-24 13:57:22,833 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-70
+2026-11-24 13:57:22,882 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-71
+2026-11-24 13:57:22,955 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-72
+2026-11-24 13:57:23,019 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-73
+2026-11-24 13:57:23,068 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-74
+2026-11-24 13:57:23,143 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-75
+2026-11-24 13:57:23,206 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-76
+2026-11-24 13:57:23,269 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-77
+2026-11-24 13:57:23,331 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-78
+2026-11-24 13:57:23,408 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-79
+2026-11-24 13:57:23,455 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-80
+2026-11-24 13:57:23,519 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-81
+2026-11-24 13:57:23,582 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-82
+2026-11-24 13:57:23,644 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-83
+2026-11-24 13:57:23,691 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-84
+2026-11-24 13:57:23,768 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-85
+2026-11-24 13:57:23,815 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-86
+2026-11-24 13:57:23,878 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-87
+2026-11-24 13:57:23,940 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-88
+2026-11-24 13:57:24,004 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-89
+2026-11-24 13:57:24,065 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-90
+2026-11-24 13:57:24,128 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-91
+2026-11-24 13:57:24,206 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-92
+2026-11-24 13:57:24,283 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-93
+2026-11-24 13:57:24,331 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-94
+2026-11-24 13:57:24,409 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-95
+2026-11-24 13:57:24,456 INFO o.a.j.t.JMeterThread: Thread started: stress-04-add096 4-96
+2026-11-24 13:57:30,003 INFO o.a.j.r.Summariser: summary +  18158 in 00:00:30 =  605.3/s Avg:    32 Min:     0 Max:   229 Err:     0 (0.00%) Active: 192 Started: 192 Finished: 0
+2026-11-24 13:57:30,003 INFO o.a.j.r.Summariser: summary =  42882 in 00:02:12 =  325.8/s Avg:    16 Min:     0 Max:   229 Err:     0 (0.00%)
+2026-11-24 13:57:58,525 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-1
+2026-11-24 13:57:58,557 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-2
+2026-11-24 13:57:58,588 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-3
+2026-11-24 13:57:58,635 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-4
+2026-11-24 13:57:58,667 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-5
+2026-11-24 13:57:58,699 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-6
+2026-11-24 13:57:58,727 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-7
+2026-11-24 13:57:58,753 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-8
+2026-11-24 13:57:58,785 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-9
+2026-11-24 13:57:58,817 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-10
+2026-11-24 13:57:58,847 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-11
+2026-11-24 13:57:58,879 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-12
+2026-11-24 13:57:58,909 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-13
+2026-11-24 13:57:58,940 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-14
+2026-11-24 13:57:58,974 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-15
+2026-11-24 13:57:58,997 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-16
+2026-11-24 13:57:59,033 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-17
+2026-11-24 13:57:59,067 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-18
+2026-11-24 13:57:59,101 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-19
+2026-11-24 13:57:59,134 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-20
+2026-11-24 13:57:59,165 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-21
+2026-11-24 13:57:59,197 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-22
+2026-11-24 13:57:59,229 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-23
+2026-11-24 13:57:59,261 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-24
+2026-11-24 13:57:59,293 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-25
+2026-11-24 13:57:59,309 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-26
+2026-11-24 13:57:59,341 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-27
+2026-11-24 13:57:59,373 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-28
+2026-11-24 13:57:59,409 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-29
+2026-11-24 13:57:59,441 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-30
+2026-11-24 13:57:59,471 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-31
+2026-11-24 13:57:59,492 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-32
+2026-11-24 13:57:59,525 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-33
+2026-11-24 13:57:59,551 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-34
+2026-11-24 13:57:59,584 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-35
+2026-11-24 13:57:59,615 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-36
+2026-11-24 13:57:59,651 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-37
+2026-11-24 13:57:59,676 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-38
+2026-11-24 13:57:59,708 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-39
+2026-11-24 13:57:59,733 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-40
+2026-11-24 13:57:59,780 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-41
+2026-11-24 13:57:59,811 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-42
+2026-11-24 13:57:59,843 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-43
+2026-11-24 13:57:59,874 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-44
+2026-11-24 13:57:59,905 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-45
+2026-11-24 13:57:59,940 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-46
+2026-11-24 13:57:59,969 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-47
+2026-11-24 13:58:00,001 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-48
+2026-11-24 13:58:00,002 INFO o.a.j.r.Summariser: summary +  21208 in 00:00:30 =  707.0/s Avg:   104 Min:     3 Max:   397 Err:     0 (0.00%) Active: 240 Started: 240 Finished: 0
+2026-11-24 13:58:00,004 INFO o.a.j.r.Summariser: summary =  64090 in 00:02:42 =  396.5/s Avg:    45 Min:     0 Max:   397 Err:     0 (0.00%)
+2026-11-24 13:58:00,033 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-49
+2026-11-24 13:58:00,065 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-50
+2026-11-24 13:58:00,080 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-51
+2026-11-24 13:58:00,112 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-52
+2026-11-24 13:58:00,143 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-53
+2026-11-24 13:58:00,176 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-54
+2026-11-24 13:58:00,209 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-55
+2026-11-24 13:58:00,241 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-56
+2026-11-24 13:58:00,271 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-57
+2026-11-24 13:58:00,292 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-58
+2026-11-24 13:58:00,324 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-59
+2026-11-24 13:58:00,355 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-60
+2026-11-24 13:58:00,393 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-61
+2026-11-24 13:58:00,424 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-62
+2026-11-24 13:58:00,459 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-63
+2026-11-24 13:58:00,490 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-64
+2026-11-24 13:58:00,522 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-65
+2026-11-24 13:58:00,566 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-66
+2026-11-24 13:58:00,582 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-67
+2026-11-24 13:58:00,613 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-68
+2026-11-24 13:58:00,645 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-69
+2026-11-24 13:58:00,674 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-70
+2026-11-24 13:58:00,706 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-71
+2026-11-24 13:58:00,738 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-72
+2026-11-24 13:58:00,784 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-73
+2026-11-24 13:58:00,799 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-74
+2026-11-24 13:58:00,831 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-75
+2026-11-24 13:58:00,862 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-76
+2026-11-24 13:58:00,893 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-77
+2026-11-24 13:58:00,925 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-78
+2026-11-24 13:58:00,957 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-79
+2026-11-24 13:58:00,987 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-80
+2026-11-24 13:58:01,018 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-81
+2026-11-24 13:58:01,034 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-82
+2026-11-24 13:58:01,066 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-83
+2026-11-24 13:58:01,102 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-84
+2026-11-24 13:58:01,142 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-85
+2026-11-24 13:58:01,174 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-86
+2026-11-24 13:58:01,206 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-87
+2026-11-24 13:58:01,237 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-88
+2026-11-24 13:58:01,269 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-89
+2026-11-24 13:58:01,301 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-90
+2026-11-24 13:58:01,332 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-91
+2026-11-24 13:58:01,363 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-92
+2026-11-24 13:58:01,394 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-93
+2026-11-24 13:58:01,430 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-94
+2026-11-24 13:58:01,456 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-95
+2026-11-24 13:58:01,488 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-96
+2026-11-24 13:58:01,519 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-97
+2026-11-24 13:58:01,549 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-98
+2026-11-24 13:58:01,581 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-99
+2026-11-24 13:58:01,612 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-100
+2026-11-24 13:58:01,628 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-101
+2026-11-24 13:58:01,674 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-102
+2026-11-24 13:58:01,690 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-103
+2026-11-24 13:58:01,722 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-104
+2026-11-24 13:58:01,768 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-105
+2026-11-24 13:58:01,784 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-106
+2026-11-24 13:58:01,816 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-107
+2026-11-24 13:58:01,848 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-108
+2026-11-24 13:58:01,892 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-109
+2026-11-24 13:58:01,908 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-110
+2026-11-24 13:58:01,940 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-111
+2026-11-24 13:58:01,972 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-112
+2026-11-24 13:58:02,019 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-113
+2026-11-24 13:58:02,035 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-114
+2026-11-24 13:58:02,085 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-115
+2026-11-24 13:58:02,112 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-116
+2026-11-24 13:58:02,144 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-117
+2026-11-24 13:58:02,176 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-118
+2026-11-24 13:58:02,207 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-119
+2026-11-24 13:58:02,238 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-120
+2026-11-24 13:58:02,270 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-121
+2026-11-24 13:58:02,286 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-122
+2026-11-24 13:58:02,331 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-123
+2026-11-24 13:58:02,347 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-124
+2026-11-24 13:58:02,378 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-125
+2026-11-24 13:58:02,424 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-126
+2026-11-24 13:58:02,440 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-127
+2026-11-24 13:58:02,472 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-128
+2026-11-24 13:58:02,504 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-129
+2026-11-24 13:58:02,531 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-130
+2026-11-24 13:58:02,566 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-131
+2026-11-24 13:58:02,598 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-132
+2026-11-24 13:58:02,631 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-133
+2026-11-24 13:58:02,659 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-134
+2026-11-24 13:58:02,691 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-135
+2026-11-24 13:58:02,723 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-136
+2026-11-24 13:58:02,755 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-137
+2026-11-24 13:58:02,786 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-138
+2026-11-24 13:58:02,818 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-139
+2026-11-24 13:58:02,850 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-140
+2026-11-24 13:58:02,866 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-141
+2026-11-24 13:58:02,909 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-142
+2026-11-24 13:58:02,941 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-143
+2026-11-24 13:58:02,957 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-144
+2026-11-24 13:58:02,992 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-145
+2026-11-24 13:58:03,019 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-146
+2026-11-24 13:58:03,068 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-147
+2026-11-24 13:58:03,108 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-148
+2026-11-24 13:58:03,124 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-149
+2026-11-24 13:58:03,156 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-150
+2026-11-24 13:58:03,186 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-151
+2026-11-24 13:58:03,218 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-152
+2026-11-24 13:58:03,251 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-153
+2026-11-24 13:58:03,285 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-154
+2026-11-24 13:58:03,309 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-155
+2026-11-24 13:58:03,341 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-156
+2026-11-24 13:58:03,383 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-157
+2026-11-24 13:58:03,401 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-158
+2026-11-24 13:58:03,434 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-159
+2026-11-24 13:58:03,459 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-160
+2026-11-24 13:58:03,491 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-161
+2026-11-24 13:58:03,526 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-162
+2026-11-24 13:58:03,551 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-163
+2026-11-24 13:58:03,588 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-164
+2026-11-24 13:58:03,613 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-165
+2026-11-24 13:58:03,646 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-166
+2026-11-24 13:58:03,676 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-167
+2026-11-24 13:58:03,713 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-168
+2026-11-24 13:58:03,734 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-169
+2026-11-24 13:58:03,768 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-170
+2026-11-24 13:58:03,802 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-171
+2026-11-24 13:58:03,834 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-172
+2026-11-24 13:58:03,858 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-173
+2026-11-24 13:58:03,896 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-174
+2026-11-24 13:58:03,926 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-175
+2026-11-24 13:58:03,950 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-176
+2026-11-24 13:58:03,984 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-177
+2026-11-24 13:58:04,015 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-178
+2026-11-24 13:58:04,060 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-179
+2026-11-24 13:58:04,100 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-180
+2026-11-24 13:58:04,118 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-181
+2026-11-24 13:58:04,149 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-182
+2026-11-24 13:58:04,181 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-183
+2026-11-24 13:58:04,209 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-184
+2026-11-24 13:58:04,253 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-185
+2026-11-24 13:58:04,276 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-186
+2026-11-24 13:58:04,303 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-187
+2026-11-24 13:58:04,335 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-188
+2026-11-24 13:58:04,367 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-189
+2026-11-24 13:58:04,393 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-190
+2026-11-24 13:58:04,424 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-191
+2026-11-24 13:58:04,455 INFO o.a.j.t.JMeterThread: Thread started: stress-05-add192 5-192
+2026-11-24 13:58:30,052 INFO o.a.j.r.Summariser: summary +  18338 in 00:00:30 =  610.2/s Avg:   419 Min:     7 Max:  1919 Err:     0 (0.00%) Active: 384 Started: 384 Finished: 0
+2026-11-24 13:58:30,059 INFO o.a.j.r.Summariser: summary =  82428 in 00:03:12 =  430.0/s Avg:   128 Min:     0 Max:  1919 Err:     0 (0.00%)
+2026-11-24 13:58:38,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-18
+2026-11-24 13:58:38,442 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-18
+2026-11-24 13:58:38,451 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-5
+2026-11-24 13:58:38,451 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-94
+2026-11-24 13:58:38,461 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-27
+2026-11-24 13:58:38,563 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-23
+2026-11-24 13:58:38,564 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-23
+2026-11-24 13:58:38,567 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-34
+2026-11-24 13:58:38,568 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-34
+2026-11-24 13:58:38,587 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-9
+2026-11-24 13:58:38,587 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-9
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-48
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-48
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-27
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-27
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-12
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-12
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-25
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-25
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-56
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-56
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-56
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-56
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-44
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-44
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-22
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-22
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-67
+2026-11-24 13:58:38,626 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-67
+2026-11-24 13:58:38,634 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-4
+2026-11-24 13:58:38,634 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-4
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-11
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-11
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-45
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-45
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-13
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-13
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-18
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-18
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-8
+2026-11-24 13:58:38,642 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-8
+2026-11-24 13:58:38,636 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-139
+2026-11-24 13:58:38,642 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-139
+2026-11-24 13:58:38,642 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-12
+2026-11-24 13:58:38,644 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-12
+2026-11-24 13:58:38,644 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-34
+2026-11-24 13:58:38,644 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-34
+2026-11-24 13:58:38,644 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-49
+2026-11-24 13:58:38,644 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-49
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-51
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-51
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-96
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-96
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-141
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-141
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-192
+2026-11-24 13:58:38,645 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-192
+2026-11-24 13:58:38,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-62
+2026-11-24 13:58:38,647 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-62
+2026-11-24 13:58:38,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-73
+2026-11-24 13:58:38,647 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-73
+2026-11-24 13:58:38,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-108
+2026-11-24 13:58:38,647 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-108
+2026-11-24 13:58:38,650 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-72
+2026-11-24 13:58:38,650 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-72
+2026-11-24 13:58:38,652 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-26
+2026-11-24 13:58:38,652 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-26
+2026-11-24 13:58:38,652 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-15
+2026-11-24 13:58:38,653 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-15
+2026-11-24 13:58:38,654 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-119
+2026-11-24 13:58:38,654 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-119
+2026-11-24 13:58:38,655 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-16
+2026-11-24 13:58:38,655 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-16
+2026-11-24 13:58:38,655 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-48
+2026-11-24 13:58:38,655 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-48
+2026-11-24 13:58:38,656 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-187
+2026-11-24 13:58:38,656 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-187
+2026-11-24 13:58:38,657 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-10
+2026-11-24 13:58:38,657 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-10
+2026-11-24 13:58:38,658 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-41
+2026-11-24 13:58:38,658 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-41
+2026-11-24 13:58:38,660 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-9
+2026-11-24 13:58:38,660 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-9
+2026-11-24 13:58:38,661 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-185
+2026-11-24 13:58:38,661 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-185
+2026-11-24 13:58:38,662 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-125
+2026-11-24 13:58:38,663 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-125
+2026-11-24 13:58:38,663 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-127
+2026-11-24 13:58:38,663 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-127
+2026-11-24 13:58:38,664 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-132
+2026-11-24 13:58:38,664 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-132
+2026-11-24 13:58:38,664 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-118
+2026-11-24 13:58:38,664 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-118
+2026-11-24 13:58:38,664 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-4
+2026-11-24 13:58:38,664 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-4
+2026-11-24 13:58:38,667 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-43
+2026-11-24 13:58:38,667 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-43
+2026-11-24 13:58:38,667 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-8
+2026-11-24 13:58:38,667 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-8
+2026-11-24 13:58:38,668 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-101
+2026-11-24 13:58:38,668 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-101
+2026-11-24 13:58:38,669 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-48
+2026-11-24 13:58:38,669 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-48
+2026-11-24 13:58:38,669 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-18
+2026-11-24 13:58:38,670 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-18
+2026-11-24 13:58:38,670 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-62
+2026-11-24 13:58:38,670 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-62
+2026-11-24 13:58:38,671 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-138
+2026-11-24 13:58:38,671 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-138
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-51
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-51
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-66
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-66
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-28
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-28
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-140
+2026-11-24 13:58:38,672 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-140
+2026-11-24 13:58:38,675 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-19
+2026-11-24 13:58:38,675 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-19
+2026-11-24 13:58:38,676 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-121
+2026-11-24 13:58:38,676 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-121
+2026-11-24 13:58:38,677 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-104
+2026-11-24 13:58:38,677 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-104
+2026-11-24 13:58:38,677 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-3
+2026-11-24 13:58:38,678 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-3
+2026-11-24 13:58:38,678 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-52
+2026-11-24 13:58:38,678 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-52
+2026-11-24 13:58:38,679 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-46
+2026-11-24 13:58:38,679 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-46
+2026-11-24 13:58:38,680 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-68
+2026-11-24 13:58:38,680 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-68
+2026-11-24 13:58:38,680 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-3
+2026-11-24 13:58:38,680 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-3
+2026-11-24 13:58:38,680 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-14
+2026-11-24 13:58:38,680 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-14
+2026-11-24 13:58:38,682 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-46
+2026-11-24 13:58:38,682 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-46
+2026-11-24 13:58:38,682 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-45
+2026-11-24 13:58:38,682 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-45
+2026-11-24 13:58:38,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-117
+2026-11-24 13:58:38,683 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-117
+2026-11-24 13:58:38,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-46
+2026-11-24 13:58:38,683 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-46
+2026-11-24 13:58:38,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-95
+2026-11-24 13:58:38,683 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-95
+2026-11-24 13:58:38,684 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-91
+2026-11-24 13:58:38,684 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-91
+2026-11-24 13:58:38,685 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-190
+2026-11-24 13:58:38,685 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-190
+2026-11-24 13:58:38,686 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-10
+2026-11-24 13:58:38,686 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-10
+2026-11-24 13:58:38,687 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-133
+2026-11-24 13:58:38,687 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-133
+2026-11-24 13:58:38,687 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-7
+2026-11-24 13:58:38,687 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-7
+2026-11-24 13:58:38,688 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-2
+2026-11-24 13:58:38,688 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-2
+2026-11-24 13:58:38,688 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-69
+2026-11-24 13:58:38,689 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-69
+2026-11-24 13:58:38,689 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-136
+2026-11-24 13:58:38,689 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-136
+2026-11-24 13:58:38,691 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-21
+2026-11-24 13:58:38,691 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-21
+2026-11-24 13:58:38,692 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-183
+2026-11-24 13:58:38,692 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-183
+2026-11-24 13:58:38,692 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-54
+2026-11-24 13:58:38,692 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-54
+2026-11-24 13:58:38,692 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-27
+2026-11-24 13:58:38,693 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-27
+2026-11-24 13:58:38,693 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-37
+2026-11-24 13:58:38,693 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-37
+2026-11-24 13:58:38,694 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-7
+2026-11-24 13:58:38,694 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-7
+2026-11-24 13:58:38,694 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-25
+2026-11-24 13:58:38,695 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-25
+2026-11-24 13:58:38,695 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-93
+2026-11-24 13:58:38,695 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-93
+2026-11-24 13:58:38,696 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-116
+2026-11-24 13:58:38,696 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-116
+2026-11-24 13:58:38,696 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-7
+2026-11-24 13:58:38,696 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-7
+2026-11-24 13:58:38,697 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-29
+2026-11-24 13:58:38,697 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-29
+2026-11-24 13:58:38,697 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-6
+2026-11-24 13:58:38,697 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-6
+2026-11-24 13:58:38,698 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-31
+2026-11-24 13:58:38,698 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-31
+2026-11-24 13:58:38,698 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-31
+2026-11-24 13:58:38,698 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-31
+2026-11-24 13:58:38,699 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-37
+2026-11-24 13:58:38,699 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-37
+2026-11-24 13:58:38,699 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-50
+2026-11-24 13:58:38,699 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-50
+2026-11-24 13:58:38,700 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-11
+2026-11-24 13:58:38,700 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-11
+2026-11-24 13:58:38,701 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-21
+2026-11-24 13:58:38,701 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-21
+2026-11-24 13:58:38,701 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-36
+2026-11-24 13:58:38,701 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-36
+2026-11-24 13:58:38,702 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-114
+2026-11-24 13:58:38,702 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-114
+2026-11-24 13:58:38,703 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-180
+2026-11-24 13:58:38,703 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-180
+2026-11-24 13:58:38,703 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-14
+2026-11-24 13:58:38,703 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-14
+2026-11-24 13:58:38,704 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-1
+2026-11-24 13:58:38,704 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-1
+2026-11-24 13:58:38,704 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-42
+2026-11-24 13:58:38,704 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-42
+2026-11-24 13:58:38,705 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-64
+2026-11-24 13:58:38,705 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-64
+2026-11-24 13:58:38,706 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-113
+2026-11-24 13:58:38,706 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-113
+2026-11-24 13:58:38,706 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-20
+2026-11-24 13:58:38,706 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-20
+2026-11-24 13:58:38,708 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-177
+2026-11-24 13:58:38,708 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-177
+2026-11-24 13:58:38,708 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-63
+2026-11-24 13:58:38,708 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-63
+2026-11-24 13:58:38,709 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-38
+2026-11-24 13:58:38,709 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-38
+2026-11-24 13:58:38,710 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-15
+2026-11-24 13:58:38,710 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-15
+2026-11-24 13:58:38,710 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-13
+2026-11-24 13:58:38,710 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-13
+2026-11-24 13:58:38,711 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-12
+2026-11-24 13:58:38,711 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-12
+2026-11-24 13:58:38,712 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-17
+2026-11-24 13:58:38,712 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-17
+2026-11-24 13:58:38,713 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-33
+2026-11-24 13:58:38,713 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-33
+2026-11-24 13:58:38,713 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-112
+2026-11-24 13:58:38,714 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-112
+2026-11-24 13:58:38,714 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-61
+2026-11-24 13:58:38,714 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-61
+2026-11-24 13:58:38,715 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-15
+2026-11-24 13:58:38,715 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-15
+2026-11-24 13:58:38,715 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-122
+2026-11-24 13:58:38,716 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-122
+2026-11-24 13:58:38,716 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-9
+2026-11-24 13:58:38,716 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-9
+2026-11-24 13:58:38,717 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-129
+2026-11-24 13:58:38,717 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-129
+2026-11-24 13:58:38,718 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-115
+2026-11-24 13:58:38,718 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-115
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-6
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-6
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-85
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-85
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-28
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-28
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-28
+2026-11-24 13:58:38,719 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-28
+2026-11-24 13:58:38,720 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-65
+2026-11-24 13:58:38,720 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-65
+2026-11-24 13:58:38,720 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-66
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-66
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-191
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-191
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-186
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-186
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-47
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-47
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-111
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-111
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-142
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-142
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-103
+2026-11-24 13:58:38,721 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-103
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-35
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-35
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-6
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-6
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-30
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-30
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-55
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-55
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-22
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-22
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-4
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-4
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-2
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-2
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-123
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-123
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-58
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-58
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-15
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-15
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-33
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-33
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-60
+2026-11-24 13:58:38,726 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-60
+2026-11-24 13:58:38,733 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-43
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-43
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-98
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-98
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-24
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-24
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-38
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-38
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-96
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-96
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-65
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-65
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-24
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-24
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-179
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-179
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-134
+2026-11-24 13:58:38,734 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-134
+2026-11-24 13:58:38,741 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-128
+2026-11-24 13:58:38,741 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-128
+2026-11-24 13:58:38,742 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-64
+2026-11-24 13:58:38,742 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-64
+2026-11-24 13:58:38,744 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-189
+2026-11-24 13:58:38,744 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-189
+2026-11-24 13:58:38,747 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-4
+2026-11-24 13:58:38,747 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-4
+2026-11-24 13:58:38,749 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-52
+2026-11-24 13:58:38,749 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-52
+2026-11-24 13:58:38,754 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-124
+2026-11-24 13:58:38,755 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-124
+2026-11-24 13:58:38,755 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-49
+2026-11-24 13:58:38,755 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-49
+2026-11-24 13:58:38,757 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-135
+2026-11-24 13:58:38,758 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-110
+2026-11-24 13:58:38,758 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-135
+2026-11-24 13:58:38,758 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-110
+2026-11-24 13:58:38,758 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-38
+2026-11-24 13:58:38,758 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-38
+2026-11-24 13:58:38,758 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-105
+2026-11-24 13:58:38,758 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-105
+2026-11-24 13:58:38,759 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-107
+2026-11-24 13:58:38,759 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-107
+2026-11-24 13:58:38,760 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-1
+2026-11-24 13:58:38,760 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-1
+2026-11-24 13:58:38,761 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-143
+2026-11-24 13:58:38,762 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-131
+2026-11-24 13:58:38,762 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-143
+2026-11-24 13:58:38,762 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-53
+2026-11-24 13:58:38,762 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-131
+2026-11-24 13:58:38,762 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-53
+2026-11-24 13:58:38,762 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-14
+2026-11-24 13:58:38,762 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-14
+2026-11-24 13:58:38,763 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-43
+2026-11-24 13:58:38,763 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-43
+2026-11-24 13:58:38,763 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-5
+2026-11-24 13:58:38,763 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-5
+2026-11-24 13:58:38,764 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-184
+2026-11-24 13:58:38,764 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-184
+2026-11-24 13:58:38,765 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-6
+2026-11-24 13:58:38,765 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-6
+2026-11-24 13:58:38,765 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-137
+2026-11-24 13:58:38,765 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-137
+2026-11-24 13:58:38,765 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-57
+2026-11-24 13:58:38,766 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-57
+2026-11-24 13:58:38,766 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-120
+2026-11-24 13:58:38,766 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-120
+2026-11-24 13:58:38,766 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-17
+2026-11-24 13:58:38,766 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-17
+2026-11-24 13:58:38,766 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-39
+2026-11-24 13:58:38,766 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-39
+2026-11-24 13:58:38,767 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-63
+2026-11-24 13:58:38,767 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-63
+2026-11-24 13:58:38,767 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-55
+2026-11-24 13:58:38,767 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-55
+2026-11-24 13:58:38,768 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-92
+2026-11-24 13:58:38,768 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-92
+2026-11-24 13:58:38,769 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-76
+2026-11-24 13:58:38,769 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-76
+2026-11-24 13:58:38,770 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-16
+2026-11-24 13:58:38,770 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-16
+2026-11-24 13:58:38,770 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-5
+2026-11-24 13:58:38,770 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-5
+2026-11-24 13:58:38,771 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-130
+2026-11-24 13:58:38,771 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-130
+2026-11-24 13:58:38,771 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-109
+2026-11-24 13:58:38,771 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-109
+2026-11-24 13:58:38,772 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-59
+2026-11-24 13:58:38,772 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-59
+2026-11-24 13:58:38,772 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-89
+2026-11-24 13:58:38,772 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-89
+2026-11-24 13:58:38,773 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-41
+2026-11-24 13:58:38,773 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-41
+2026-11-24 13:58:38,773 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-3
+2026-11-24 13:58:38,774 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-3
+2026-11-24 13:58:38,775 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-20
+2026-11-24 13:58:38,775 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-20
+2026-11-24 13:58:38,779 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-2
+2026-11-24 13:58:38,779 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-2
+2026-11-24 13:58:38,779 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-126
+2026-11-24 13:58:38,779 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-126
+2026-11-24 13:58:38,780 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-94
+2026-11-24 13:58:38,780 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-13
+2026-11-24 13:58:38,780 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-94
+2026-11-24 13:58:38,781 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-13
+2026-11-24 13:58:38,781 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-47
+2026-11-24 13:58:38,782 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-47
+2026-11-24 13:58:38,782 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-97
+2026-11-24 13:58:38,783 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-76
+2026-11-24 13:58:38,783 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-8
+2026-11-24 13:58:38,783 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-97
+2026-11-24 13:58:38,783 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-76
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-167
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-167
+2026-11-24 13:58:38,783 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-8
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-181
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-181
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-32
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-24
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-32
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-24
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-9
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-9
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-16
+2026-11-24 13:58:38,784 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-16
+2026-11-24 13:58:38,786 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-100
+2026-11-24 13:58:38,786 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-100
+2026-11-24 13:58:38,786 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-71
+2026-11-24 13:58:38,786 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-71
+2026-11-24 13:58:38,786 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-79
+2026-11-24 13:58:38,786 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-79
+2026-11-24 13:58:38,786 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-30
+2026-11-24 13:58:38,787 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-30
+2026-11-24 13:58:38,787 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-7
+2026-11-24 13:58:38,787 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-7
+2026-11-24 13:58:38,787 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-40
+2026-11-24 13:58:38,787 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-40
+2026-11-24 13:58:38,787 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-11
+2026-11-24 13:58:38,787 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-11
+2026-11-24 13:58:38,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-81
+2026-11-24 13:58:38,788 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-81
+2026-11-24 13:58:38,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-77
+2026-11-24 13:58:38,788 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-77
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-159
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-36
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-159
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-182
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-36
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-37
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-21
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-182
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-37
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-84
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-21
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-84
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-30
+2026-11-24 13:58:38,790 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-30
+2026-11-24 13:58:38,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-4
+2026-11-24 13:58:38,791 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-4
+2026-11-24 13:58:38,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-158
+2026-11-24 13:58:38,791 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-158
+2026-11-24 13:58:38,792 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-6
+2026-11-24 13:58:38,792 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-6
+2026-11-24 13:58:38,792 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-26
+2026-11-24 13:58:38,792 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-26
+2026-11-24 13:58:38,792 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-80
+2026-11-24 13:58:38,792 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-80
+2026-11-24 13:58:38,793 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-20
+2026-11-24 13:58:38,793 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-20
+2026-11-24 13:58:38,793 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-175
+2026-11-24 13:58:38,793 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-175
+2026-11-24 13:58:38,793 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-32
+2026-11-24 13:58:38,794 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-32
+2026-11-24 13:58:38,794 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-166
+2026-11-24 13:58:38,794 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-166
+2026-11-24 13:58:38,794 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-31
+2026-11-24 13:58:38,794 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-31
+2026-11-24 13:58:38,794 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-44
+2026-11-24 13:58:38,795 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-44
+2026-11-24 13:58:38,795 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-83
+2026-11-24 13:58:38,795 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-83
+2026-11-24 13:58:38,795 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-8
+2026-11-24 13:58:38,795 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-8
+2026-11-24 13:58:38,795 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-93
+2026-11-24 13:58:38,795 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-93
+2026-11-24 13:58:38,797 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-54
+2026-11-24 13:58:38,797 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-54
+2026-11-24 13:58:38,798 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-42
+2026-11-24 13:58:38,798 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-42
+2026-11-24 13:58:38,798 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-17
+2026-11-24 13:58:38,798 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-17
+2026-11-24 13:58:38,798 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-10
+2026-11-24 13:58:38,798 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-10
+2026-11-24 13:58:38,799 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-32
+2026-11-24 13:58:38,799 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-32
+2026-11-24 13:58:38,799 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-58
+2026-11-24 13:58:38,800 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-58
+2026-11-24 13:58:38,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-86
+2026-11-24 13:58:38,800 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-86
+2026-11-24 13:58:38,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-145
+2026-11-24 13:58:38,800 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-145
+2026-11-24 13:58:38,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-188
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-188
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-164
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-164
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-13
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-13
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-147
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-147
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-156
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-156
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-78
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-78
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-53
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-53
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-154
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-154
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-23
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-23
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-8
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-8
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-83
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-83
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-20
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-20
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-81
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-15
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-81
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-15
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-153
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-153
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-176
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-176
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-60
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-25
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-60
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-25
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-149
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-149
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-90
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-90
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-151
+2026-11-24 13:58:38,801 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-151
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-19
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-85
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-19
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-85
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-26
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-26
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-161
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-161
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-75
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-75
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-169
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-169
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-28
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-28
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-2
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-2
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-99
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-99
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-16
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-16
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-16
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-16
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-41
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-41
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-146
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-146
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-22
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-22
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-13
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-13
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-26
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-26
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-23
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-23
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-3
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-3
+2026-11-24 13:58:38,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-12
+2026-11-24 13:58:38,817 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-12
+2026-11-24 13:58:38,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-35
+2026-11-24 13:58:38,817 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-35
+2026-11-24 13:58:38,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-87
+2026-11-24 13:58:38,817 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-87
+2026-11-24 13:58:38,818 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-157
+2026-11-24 13:58:38,818 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-18
+2026-11-24 13:58:38,818 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-157
+2026-11-24 13:58:38,818 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-18
+2026-11-24 13:58:38,818 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-150
+2026-11-24 13:58:38,818 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-150
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-22
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-22
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-155
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-155
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-78
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-78
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-82
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-14
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-82
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-14
+2026-11-24 13:58:38,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-77
+2026-11-24 13:58:38,820 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-77
+2026-11-24 13:58:38,820 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-3
+2026-11-24 13:58:38,820 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-3
+2026-11-24 13:58:38,821 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-19
+2026-11-24 13:58:38,821 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-19
+2026-11-24 13:58:38,821 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-71
+2026-11-24 13:58:38,821 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-71
+2026-11-24 13:58:38,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-23
+2026-11-24 13:58:38,822 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-23
+2026-11-24 13:58:38,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-17
+2026-11-24 13:58:38,823 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-17
+2026-11-24 13:58:38,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-61
+2026-11-24 13:58:38,823 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-61
+2026-11-24 13:58:38,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-11
+2026-11-24 13:58:38,823 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-11
+2026-11-24 13:58:38,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-14
+2026-11-24 13:58:38,824 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-14
+2026-11-24 13:58:38,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-59
+2026-11-24 13:58:38,825 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-59
+2026-11-24 13:58:38,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-11
+2026-11-24 13:58:38,825 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-11
+2026-11-24 13:58:38,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-106
+2026-11-24 13:58:38,826 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-106
+2026-11-24 13:58:38,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-91
+2026-11-24 13:58:38,826 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-91
+2026-11-24 13:58:38,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-5
+2026-11-24 13:58:38,827 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-5
+2026-11-24 13:58:38,827 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-29
+2026-11-24 13:58:38,827 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-29
+2026-11-24 13:58:38,827 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-57
+2026-11-24 13:58:38,827 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-57
+2026-11-24 13:58:38,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-75
+2026-11-24 13:58:38,828 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-75
+2026-11-24 13:58:38,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-36
+2026-11-24 13:58:38,828 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-36
+2026-11-24 13:58:38,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-165
+2026-11-24 13:58:38,828 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-165
+2026-11-24 13:58:38,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-89
+2026-11-24 13:58:38,829 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-89
+2026-11-24 13:58:38,829 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-144
+2026-11-24 13:58:38,829 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-144
+2026-11-24 13:58:38,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-25
+2026-11-24 13:58:38,830 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-25
+2026-11-24 13:58:38,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-160
+2026-11-24 13:58:38,830 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-160
+2026-11-24 13:58:38,831 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-84
+2026-11-24 13:58:38,831 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-84
+2026-11-24 13:58:38,831 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-87
+2026-11-24 13:58:38,831 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-87
+2026-11-24 13:58:38,831 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-50
+2026-11-24 13:58:38,831 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-50
+2026-11-24 13:58:38,832 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-21
+2026-11-24 13:58:38,832 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-21
+2026-11-24 13:58:38,832 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-79
+2026-11-24 13:58:38,832 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-79
+2026-11-24 13:58:38,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-44
+2026-11-24 13:58:38,833 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-44
+2026-11-24 13:58:38,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-163
+2026-11-24 13:58:38,833 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-163
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-171
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-171
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-31
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-31
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-152
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-152
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-40
+2026-11-24 13:58:38,834 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-40
+2026-11-24 13:58:38,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-45
+2026-11-24 13:58:38,835 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-45
+2026-11-24 13:58:38,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-173
+2026-11-24 13:58:38,835 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-173
+2026-11-24 13:58:38,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-73
+2026-11-24 13:58:38,835 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-73
+2026-11-24 13:58:38,836 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-12
+2026-11-24 13:58:38,836 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-12
+2026-11-24 13:58:38,839 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-82
+2026-11-24 13:58:38,839 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-67
+2026-11-24 13:58:38,839 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-82
+2026-11-24 13:58:38,839 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-67
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-70
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-74
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-70
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-74
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-34
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-102
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-7
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-102
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-9
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-7
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-70
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-9
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-34
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-29
+2026-11-24 13:58:38,840 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-70
+2026-11-24 13:58:38,841 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-29
+2026-11-24 13:58:38,841 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-30
+2026-11-24 13:58:38,841 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-42
+2026-11-24 13:58:38,841 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-30
+2026-11-24 13:58:38,841 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-42
+2026-11-24 13:58:38,841 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-88
+2026-11-24 13:58:38,841 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-88
+2026-11-24 13:58:38,842 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-2
+2026-11-24 13:58:38,842 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-2
+2026-11-24 13:58:38,842 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-170
+2026-11-24 13:58:38,842 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-170
+2026-11-24 13:58:38,842 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-69
+2026-11-24 13:58:38,842 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-69
+2026-11-24 13:58:38,843 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-32
+2026-11-24 13:58:38,843 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-32
+2026-11-24 13:58:38,843 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-10
+2026-11-24 13:58:38,843 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-10
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-39
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-27
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-39
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-27
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-1
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-1
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-68
+2026-11-24 13:58:38,844 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-68
+2026-11-24 13:58:38,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-148
+2026-11-24 13:58:38,845 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-148
+2026-11-24 13:58:38,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-172
+2026-11-24 13:58:38,845 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-172
+2026-11-24 13:58:38,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-88
+2026-11-24 13:58:38,845 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-88
+2026-11-24 13:58:38,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-01-add016 1-10
+2026-11-24 13:58:38,846 INFO o.a.j.t.JMeterThread: Thread finished: stress-01-add016 1-10
+2026-11-24 13:58:38,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-40
+2026-11-24 13:58:38,846 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-40
+2026-11-24 13:58:38,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-24
+2026-11-24 13:58:38,847 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-24
+2026-11-24 13:58:38,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-29
+2026-11-24 13:58:38,847 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-29
+2026-11-24 13:58:38,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-5
+2026-11-24 13:58:38,848 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-5
+2026-11-24 13:58:38,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-174
+2026-11-24 13:58:38,848 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-174
+2026-11-24 13:58:38,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-72
+2026-11-24 13:58:38,848 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-72
+2026-11-24 13:58:38,849 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-02-add032 2-1
+2026-11-24 13:58:38,849 INFO o.a.j.t.JMeterThread: Thread finished: stress-02-add032 2-1
+2026-11-24 13:58:38,849 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-19
+2026-11-24 13:58:38,849 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-19
+2026-11-24 13:58:38,850 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-47
+2026-11-24 13:58:38,850 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-47
+2026-11-24 13:58:38,850 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-39
+2026-11-24 13:58:38,850 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-39
+2026-11-24 13:58:38,851 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-03-add048 3-1
+2026-11-24 13:58:38,851 INFO o.a.j.t.JMeterThread: Thread finished: stress-03-add048 3-1
+2026-11-24 13:58:38,851 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-168
+2026-11-24 13:58:38,851 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-168
+2026-11-24 13:58:38,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-74
+2026-11-24 13:58:38,866 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-74
+2026-11-24 13:58:38,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-178
+2026-11-24 13:58:38,866 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-178
+2026-11-24 13:58:38,889 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-04-add096 4-86
+2026-11-24 13:58:38,889 INFO o.a.j.t.JMeterThread: Thread finished: stress-04-add096 4-86
+2026-11-24 13:58:38,896 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-92
+2026-11-24 13:58:38,896 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-92
+2026-11-24 13:58:38,897 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-80
+2026-11-24 13:58:38,897 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-80
+2026-11-24 13:58:38,898 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-162
+2026-11-24 13:58:38,898 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-90
+2026-11-24 13:58:38,898 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-90
+2026-11-24 13:58:38,898 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-162
+2026-11-24 13:58:38,901 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-33
+2026-11-24 13:58:38,901 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-95
+2026-11-24 13:58:38,902 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-95
+2026-11-24 13:58:38,902 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-33
+2026-11-24 13:58:38,923 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: stress-05-add192 5-35
+2026-11-24 13:58:38,923 INFO o.a.j.t.JMeterThread: Thread finished: stress-05-add192 5-35
+2026-11-24 13:58:38,923 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-24 13:58:38,957 INFO o.a.j.r.Summariser: summary +   5174 in 00:00:09 =  581.1/s Avg:   558 Min:    21 Max:  1744 Err:     0 (0.00%) Active: 0 Started: 384 Finished: 384
+2026-11-24 13:58:38,957 INFO o.a.j.r.Summariser: summary =  87602 in 00:03:21 =  436.7/s Avg:   154 Min:     0 Max:  1919 Err:     0 (0.00%)
+2026-11-24 13:58:38,958 INFO o.a.j.JMeter: Generating Dashboard
+2026-11-24 13:58:38,958 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-11-24 13:58:39,133 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-11-24 13:58:41,931 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-11-24 13:58:41,931 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-11-24 13:58:41,931 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-11-24 13:58:41,931 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-11-24 13:58:41,953 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-11-24 13:58:41,955 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-11-24 13:58:41,955 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-11-24 13:58:41,955 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-11-24 13:58:42,611 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-11-24 13:58:42,611 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-11-24 13:58:42,611 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-11-24 13:58:42,627 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-11-24 13:58:43,233 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-11-24 13:58:43,235 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 613214 samples
+2026-11-24 13:58:43,235 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-11-24 13:58:43,235 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-11-24 13:58:43,235 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-11-24 13:58:43,235 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-11-24 13:58:43,238 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-11-24 13:58:43,238 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-11-24 13:58:43,242 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-11-24 13:58:43,245 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-11-24 13:58:43,245 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-11-24 13:58:43,245 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-11-24 13:58:43,245 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 1314030 samples
+2026-11-24 13:58:43,245 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 262806 samples
+2026-11-24 13:58:43,245 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 87602 samples
+2026-11-24 13:58:43,246 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 87602 samples produced in 3s 873 ms on channel 0
+2026-11-24 13:58:43,246 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-11-24 13:58:43,364 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-11-24 13:58:43,365 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-11-24 13:58:43,365 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-11-24 13:58:43,366 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-11-24 13:58:43,367 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\html\statistics.json
+2026-11-24 13:58:43,424 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-11-24 13:58:43,424 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\html
+2026-11-24 13:58:43,742 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\html, creating folder structure
+2026-11-24 13:58:43,742 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Users\tdtho\AppData\Local\Temp\csc13003-hw05-23120262\tools\apache-jmeter-5.6.3\bin\report-template' to 'D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\html', got message: D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\html, found non empty folder with following content [D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\results\stress\20261124-run01\html\statistics.json], will be ignored
+2026-11-24 13:58:44,092 INFO o.a.j.JMeter: Dashboard generated

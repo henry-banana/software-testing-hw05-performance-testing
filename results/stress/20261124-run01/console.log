@@ -1,0 +1,25 @@
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\test-plans\23120262_Stress_20261124.jmx
+Starting standalone test @ 2026 Nov 24 13:55:18 ICT (1795503318117)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +    733 in 00:00:12 =   62.8/s Avg:     4 Min:     0 Max:    58 Err:     0 (0.00%) Active: 16 Started: 16 Finished: 0
+summary +   2802 in 00:00:30 =   93.2/s Avg:     3 Min:     0 Max:    35 Err:     0 (0.00%) Active: 26 Started: 26 Finished: 0
+summary =   3535 in 00:00:42 =   84.7/s Avg:     3 Min:     0 Max:    58 Err:     0 (0.00%)
+summary +   7980 in 00:00:30 =  266.8/s Avg:     4 Min:     0 Max:    42 Err:     0 (0.00%) Active: 48 Started: 48 Finished: 0
+summary =  11515 in 00:01:12 =  160.7/s Avg:     3 Min:     0 Max:    58 Err:     0 (0.00%)
+summary +  13209 in 00:00:30 =  440.5/s Avg:     6 Min:     0 Max:    65 Err:     0 (0.00%) Active: 96 Started: 96 Finished: 0
+summary =  24724 in 00:01:42 =  243.3/s Avg:     5 Min:     0 Max:    65 Err:     0 (0.00%)
+summary +  18158 in 00:00:30 =  605.3/s Avg:    32 Min:     0 Max:   229 Err:     0 (0.00%) Active: 192 Started: 192 Finished: 0
+summary =  42882 in 00:02:12 =  325.8/s Avg:    16 Min:     0 Max:   229 Err:     0 (0.00%)
+summary +  21208 in 00:00:30 =  707.0/s Avg:   104 Min:     3 Max:   397 Err:     0 (0.00%) Active: 240 Started: 240 Finished: 0
+summary =  64090 in 00:02:42 =  396.5/s Avg:    45 Min:     0 Max:   397 Err:     0 (0.00%)
+summary +  18338 in 00:00:30 =  610.2/s Avg:   419 Min:     7 Max:  1919 Err:     0 (0.00%) Active: 384 Started: 384 Finished: 0
+summary =  82428 in 00:03:12 =  430.0/s Avg:   128 Min:     0 Max:  1919 Err:     0 (0.00%)
+summary +   5174 in 00:00:09 =  581.1/s Avg:   558 Min:    21 Max:  1744 Err:     0 (0.00%) Active: 0 Started: 384 Finished: 384
+summary =  87602 in 00:03:21 =  436.7/s Avg:   154 Min:     0 Max:  1919 Err:     0 (0.00%)
+Tidying up ...    @ 2026 Nov 24 13:58:38 ICT (1795503518957)
+... end of run
