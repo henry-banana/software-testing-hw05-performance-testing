@@ -1,0 +1,18 @@
+{
+  "scenario": "spike",
+  "run_id": "20261124-run01",
+  "sut_commit": "de0f48f5b40939692e7029943295d44788f617ea",
+  "plan": "23120262_Spike_20261124.jmx",
+  "node": "v24.16.0",
+  "java": "openjdk 21.0.10 2026-01-20 LTS",
+  "jmeter": "5.6.3",
+  "fixture_rows": 384,
+  "hostname": "tdthoa",
+  "operator": "Codex CLI",
+  "behavior": "Disposable local EShop seeded anew by startup",
+  "overrides": [],
+  "status": "completed",
+  "started_at": "2026-11-24T13:58:57.224+07:00",
+  "jmeter_start_ms": 1795503538239,
+  "finished_at": "2026-11-24T14:00:42.432+07:00"
+}
