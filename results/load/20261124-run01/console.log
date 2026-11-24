@@ -1,0 +1,19 @@
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using D:\Workspace\Study\courses-fit-hcmus\2026-2027\csc13003-testing\hw05\software-testing-hw05-performance-testing\test-plans\23120262_Load_20261124.jmx
+Starting standalone test @ 2026 Nov 24 13:53:20 ICT (1795503200463)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +    253 in 00:00:10 =   26.6/s Avg:     5 Min:     1 Max:    91 Err:     0 (0.00%) Active: 11 Started: 11 Finished: 0
+summary +   2694 in 00:00:30 =   90.5/s Avg:     3 Min:     0 Max:    27 Err:     0 (0.00%) Active: 16 Started: 16 Finished: 0
+summary =   2947 in 00:00:39 =   75.0/s Avg:     3 Min:     0 Max:    91 Err:     0 (0.00%)
+summary +   2802 in 00:00:30 =   93.4/s Avg:     3 Min:     0 Max:    26 Err:     0 (0.00%) Active: 16 Started: 16 Finished: 0
+summary =   5749 in 00:01:09 =   83.0/s Avg:     3 Min:     0 Max:    91 Err:     0 (0.00%)
+summary +   2790 in 00:00:30 =   93.0/s Avg:     3 Min:     0 Max:    27 Err:     0 (0.00%) Active: 14 Started: 16 Finished: 2
+summary =   8539 in 00:01:39 =   86.0/s Avg:     3 Min:     0 Max:    91 Err:     0 (0.00%)
+summary +     83 in 00:00:01 =  118.9/s Avg:     2 Min:     0 Max:    13 Err:     0 (0.00%) Active: 0 Started: 16 Finished: 16
+summary =   8622 in 00:01:40 =   86.2/s Avg:     3 Min:     0 Max:    91 Err:     0 (0.00%)
+Tidying up ...    @ 2026 Nov 24 13:55:00 ICT (1795503300707)
+... end of run
