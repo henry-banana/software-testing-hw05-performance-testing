@@ -1,0 +1,21 @@
+{
+  "sut_commit": "de0f48f5b40939692e7029943295d44788f617ea",
+  "counted_query": "SELECT * FROM orders WHERE user_id = ? ORDER BY id DESC",
+  "baseline_journal_mode": "delete",
+  "baseline_plan": [
+    [
+      3,
+      0,
+      216,
+      "SCAN orders"
+    ]
+  ],
+  "memory_copy_indexed_plan": [
+    [
+      4,
+      0,
+      61,
+      "SEARCH orders USING INDEX hw05_orders_user_id_id (user_id=?)"
+    ]
+  ]
+}

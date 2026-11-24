@@ -1,12 +1,14 @@
 # Bằng chứng
 
-| Mục | Nội dung cần thu |
-| --- | --- |
-| Load, Stress, Spike | Mỗi lượt chính thức có ảnh JMeter và tài nguyên backend cùng khung, ghép được với run ID |
-| Endurance | Thời lượng, mức tải, ảnh hoặc số liệu CPU và RAM theo thời gian |
-| Hardware | Ảnh dxdiag hoặc tương đương, hostname dùng ở các HW trước, bảng CPU, RAM, hệ điều hành và phiên bản công cụ |
-| GitHub Issues | Ảnh trang issue và liên kết tới hồ sơ lỗi nếu có |
-| Demo | YouTube Unlisted, tổng ít nhất 6 phút, giọng tiếng Việt của sinh viên và JMeter cùng resource monitor trong khung |
-| Agent Skill | Mốc thời gian hoặc video riêng minh họa trọn một nhóm endpoint |
+[Bảng phần cứng](hardware.md) lấy từ Windows CIM trên máy chạy. [Ảnh DxDiag](dxdiag-playwright.png) hiển thị [các trường đã chọn từ XML DxDiag](dxdiag-system.json) và được chụp bằng Playwright. Hostname TDTHOA khớp giá trị `tdthoa` trong terminal HW04.
 
-Ghi người chạy và thời điểm theo bằng chứng thực tế.
+Các ảnh live hiển thị đầu ra thật từ CLI JMeter bên cạnh số CPU/RAM mà psutil đọc theo PID của Node và Java. Mỗi ảnh ghi thời điểm, phase và run ID. Dữ liệu được đọc trong lúc hai process còn chạy. Dùng [chỉ mục lượt chạy](../results/README.md) để kiểm ảnh bằng console và resource CSV tương ứng.
+
+| Evidence | Phép đo |
+| --- | --- |
+| [Load live](live/load-20261124-run02.png) và [biểu đồ](load-metrics.png) | Capture run02, biểu đồ JTL/resource run01 |
+| [Stress live](live/stress-20261124-run02.png) và [biểu đồ](stress-metrics.png) | Capture run02, biểu đồ JTL/resource run01 |
+| [Spike live](live/spike-20261124-run02.png) và [biểu đồ](spike-metrics.png) | Capture run02, biểu đồ JTL/resource run01 |
+| [Endurance live](live/endurance-20261124-run01.png) và [biểu đồ](endurance-metrics.png) | Run01 |
+
+Ảnh chạy tải là ảnh trình duyệt của một bảng theo dõi CLI và tài nguyên tiến trình. Ảnh phần cứng là bản xem các trường trong export DxDiag. Video tự thuyết minh cần bổ sung. [Kịch bản quay](../docs/demo-video.md)

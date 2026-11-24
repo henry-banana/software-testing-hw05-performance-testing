@@ -1,0 +1,24 @@
+{
+  "sut": "de0f48f5b40939692e7029943295d44788f617ea",
+  "at": "2026-11-24T14:00:44.496755+07:00",
+  "sequential_attempts": [
+    {
+      "http": 401,
+      "error": "Invalid email or password"
+    },
+    {
+      "http": 401,
+      "error": "Invalid email or password"
+    },
+    {
+      "http": 403,
+      "error": "Tài khoản đã bị khóa. Vui lòng thử lại sau."
+    }
+  ],
+  "valid_login_after_restart_and_reseed": [
+    {
+      "http": 200,
+      "token_present": true
+    }
+  ]
+}
