@@ -10,6 +10,8 @@
 
 *Tài liệu được biên soạn lại từ Med Kharbach, PhD (2026) — Mẫu Chính sách Sử dụng AI cho Giáo dục Đại học. Giấy phép CC BY-NC-SA 4.0. Phiên bản này được FIT@HCMUS điều chỉnh cho môn CS423 / CSC13003 Kiểm chứng Phần mềm.*
 
+Dữ kiện để sinh viên rà. Tài khoản, mật khẩu và địa chỉ trong CSV là dữ liệu tổng hợp. JTL lưu thông tin sample và không lưu body phản hồi, token hoặc header xác thực. Kiểm lại quyền chia sẻ, dữ liệu cá nhân và các mục cam kết trước khi ký.
+
 ## 1. Trước khi dùng AI
 
 - [ ] Đã xác nhận Cấp độ AI cho bài tập này.
@@ -52,12 +54,12 @@
 
 ## Chữ ký
 
-| Họ tên sinh viên (in hoa): |                                        |
+| Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
 |----------------------------|----------------------------------------|
-| MSSV:                      |                                        |
-| Lớp / Khoá:                |                                        |
+| MSSV:                      | 23120262 |
+| Lớp / Khoá:                | CQ2023/3 |
 | Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
-| Giảng viên:                |                                        |
+| Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
 | Ngày:                      |                                        |
 | Chữ ký:                    |                                        |
 

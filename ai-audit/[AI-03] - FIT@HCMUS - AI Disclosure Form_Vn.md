@@ -15,19 +15,21 @@
 | Mục               | Giá trị                                |
 |-------------------|----------------------------------------|
 | Môn học:          | CS423 / CSC13003 – Kiểm chứng Phần mềm |
-| Mã bài tập:       |                                        |
-| Tên bài tập:      |                                        |
+| Mã bài tập:       | HW05-AI |
+| Tên bài tập:      | HW05 Performance Testing |
 | Cấp độ AI (1–5):  | Cấp \_\_\_\_                           |
-| Ngày:             |                                        |
-| Họ tên sinh viên: |                                        |
+| Ngày:             | 24/11/2026 (ngày chuẩn bị khai báo) |
+| Họ tên sinh viên: | Tống Dương Thái Hòa |
 |                   |                                        |
-| MSSV:             |                                        |
+| MSSV:             | 23120262 |
 
 ## 2. Câu hỏi Khai báo
 
 ### 1. Công cụ AI đã dùng:
 
 *Liệt kê mọi công cụ AI dùng cho bài tập này (ví dụ AI Tool (e.g., ChatGPT, Claude, Gemini), ChatGPT, GitHub Copilot, Cursor, Gemini).*
+
+Codex (OpenAI).
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -39,6 +41,8 @@
 
 *Tick tất cả: [ ] brainstorm [ ] outline [ ] viết nháp [ ] phản hồi [ ] sửa chữa [ ] code [ ] phân tích dữ liệu [ ] thiết kế đồ hoạ [ ] khác (ghi rõ).*
 
+Thiết kế test, sinh JMX và CSV, viết runner, chạy CLI, phân tích số liệu, dựng báo cáo và đề xuất liên tục.
+
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -48,6 +52,8 @@
 ### 3. Prompt / nhiệm vụ chính cho AI:
 
 *Dán nguyên văn 2–3 prompt quan trọng nhất. Để xem đầy đủ, đính kèm Phụ lục A (prompt_log.md).*
+
+Xem các prompt nguyên văn và thời điểm trong [AI Log](AI-LOG.md).
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,6 +66,8 @@
 ### 4. Phần cụ thể AI đóng góp:
 
 *Càng cụ thể càng tốt. Ví dụ: 'AI sinh TC01–TC15 ở Mục 3.2; tôi viết lại TC04 và TC11; AI KHÔNG đóng góp vào Mục 1, 2, 4, hoặc AI Critique.'*
+
+Codex viết ba plan, dữ liệu thử, script, phần phân tích, lưu đồ và bản nháp AI Critique. Codex chạy các lượt đo trên máy cục bộ. Phần review của sinh viên, tên người thực hiện video và chữ ký do sinh viên xác nhận.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -85,6 +93,8 @@
 
 *Môn Kiểm chứng Phần mềm dùng phong cách IEEE. Ví dụ: Anthropic. (2026). AI Tool (e.g., ChatGPT, Claude, Gemini) \[Large language model\]. https://claude.ai*
 
+OpenAI. (2026). Codex [AI coding agent]. https://openai.com/codex/
+
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -99,12 +109,12 @@
 
 ## Chữ ký
 
-| Họ tên sinh viên (in hoa): |                                        |
+| Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
 |----------------------------|----------------------------------------|
-| MSSV:                      |                                        |
-| Lớp / Khoá:                |                                        |
+| MSSV:                      | 23120262 |
+| Lớp / Khoá:                | CQ2023/3 |
 | Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
-| Giảng viên:                |                                        |
+| Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
 | Ngày:                      |                                        |
 | Chữ ký:                    |                                        |
 

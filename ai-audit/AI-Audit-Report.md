@@ -1,17 +1,25 @@
 # AI Audit Report
 
-MSSV 23120262. Khai báo theo đề khi sử dụng AI.
+MSSV 23120262. Bài tập HW05 Performance Testing.
 
 I use AI tools for the following tasks.
 
-| Công việc | Công cụ AI | Bản ghi tương tác | Phần sinh viên kiểm tra |
-| --- | --- | --- | --- |
-| Đọc đề, khảo sát nguồn và chuẩn bị repo | Codex | [AI Log](AI-LOG.md) | |
-| Thiết kế và tạo test plans | | | |
-| Phân tích JTL và đề xuất tối ưu | | | |
-| Đề xuất continuous testing và Agent Skill | | | |
+| Giai đoạn | Công cụ và đóng góp AI | Kiểm tra và sửa ghi nhận |
+| --- | --- | --- |
+| Đọc đề, đối chiếu repo cũ và setup | Codex đọc đề PDF và đề xuất bố cục, JMeter, workflow | Rubric Load đối chiếu trực tiếp với đề. Workflow đổi sau khi đọc README của Phúc Hoàng |
+| Thiết kế và thực thi | Codex sinh JMX, CSV, runner và thực thi JMeter CLI | Giá sản phẩm sửa theo fixture. Dùng Java 21 sau lỗi Groovy. Kiểm đủ sáu bước bằng smoke |
+| Phân tích JTL | Codex dùng output dashboard, dữ liệu gốc và script kiểm lại | Sửa cách đọc `pct1ResTime`, so cửa sổ JMeter với tập đủ, phân biệt lỗi và suy giảm latency |
+| Giải pháp, đề xuất và trình bày | Codex đề xuất tối ưu, continuous testing, skill, kịch bản và xuất PDF | Đối chiếu truy vấn SQLite, mô hình kết nối và hướng dẫn JMeter. Kiểm cú pháp skill |
+| Phần của sinh viên | Prompt và yêu cầu theo nhật ký | Điền phần tự review, phản biện bằng lời của sinh viên, chữ ký, điểm tự chấm và video sau khi thực hiện |
 
-Khi hoàn tất, đưa nội dung tương tác thật gồm công cụ, ngày giờ, prompt và đầu ra vào phụ lục nộp bài. Ghi rõ phần nào do sinh viên kiểm tra và sửa.
+Công cụ thực thi và thu dữ liệu gồm Apache JMeter 5.6.3, Java Temurin 21, Node.js, Python và psutil. Dùng Windows CIM để thu thông số máy. Quyết định đo trên cùng host và loopback được ghi trong báo cáo. Test data hoàn toàn tổng hợp.
+
+## Phụ lục tương tác và phân tích
+
+- [Nhật ký prompt, thời gian và đầu ra](AI-LOG.md)
+- [Phân tích AI Task 2](AI-Analysis-Draft.md)
+- [Đối chiếu JTL và tối ưu](AI-Analysis-Review.md)
+- [Bản nháp AI Critique](AI-Critique.md)
 
 ## Biểu mẫu tiếng Việt
 

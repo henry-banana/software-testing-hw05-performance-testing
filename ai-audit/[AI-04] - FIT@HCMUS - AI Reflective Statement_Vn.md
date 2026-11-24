@@ -15,10 +15,10 @@
 | Mục                            | Giá trị                                |
 |--------------------------------|----------------------------------------|
 | Môn học:                       | CS423 / CSC13003 – Kiểm chứng Phần mềm |
-| Tên Project / Đồ án:           |                                        |
-| Thành viên nhóm (nếu là nhóm): |                                        |
-| Họ tên sinh viên:              |                                        |
-| MSSV:                          |                                        |
+| Tên Project / Đồ án:           | HW05 Performance Testing |
+| Thành viên nhóm (nếu là nhóm): | Bài cá nhân |
+| Họ tên sinh viên:              | Tống Dương Thái Hòa |
+| MSSV:                          | 23120262 |
 | Ngày nộp:                      |                                        |
 
 ## 2. Câu hỏi Suy ngẫm
@@ -26,6 +26,8 @@
 ### 1. AI đã hỗ trợ công việc của bạn như thế nào?
 
 *Mô tả cụ thể AI đóng góp ở đâu trong project: thiết kế test, brainstorm scenario, sinh code, phân tích log, triage defect, viết tài liệu, chuẩn bị slide, v.v.*
+
+Dữ kiện để sinh viên suy ngẫm. Codex đề xuất workflow, tạo fixture và JMX, vận hành JMeter CLI, đối chiếu JTL và chuẩn bị phương án theo dõi hồi quy.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -113,12 +115,12 @@
 
 ## Chữ ký
 
-| Họ tên sinh viên (in hoa): |                                        |
+| Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
 |----------------------------|----------------------------------------|
-| MSSV:                      |                                        |
-| Lớp / Khoá:                |                                        |
+| MSSV:                      | 23120262 |
+| Lớp / Khoá:                | CQ2023/3 |
 | Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
-| Giảng viên:                |                                        |
+| Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
 | Ngày:                      |                                        |
 | Chữ ký:                    |                                        |
 
