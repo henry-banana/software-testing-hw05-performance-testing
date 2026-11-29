@@ -57,7 +57,7 @@ def export(source, output, fonts, review):
     archive.add(str(fonts.resolve()))
     html = render(parser, source)
     if source.name == "AI-Audit-Report.md":
-        appendix = ["AI-LOG.md", "AI-Analysis-Draft.md", "AI-Analysis-Review.md"]
+        appendix = ["AI-LOG.md"]
         for name in appendix:
             html += render(parser, AUDIT / name)
     if review:
