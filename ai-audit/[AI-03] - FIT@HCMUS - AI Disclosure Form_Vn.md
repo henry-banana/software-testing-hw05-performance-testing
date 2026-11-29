@@ -17,8 +17,8 @@
 | Môn học:          | CS423 / CSC13003 – Kiểm chứng Phần mềm |
 | Mã bài tập:       | HW05-AI |
 | Tên bài tập:      | HW05 Performance Testing |
-| Cấp độ AI (1–5):  | Cấp \_\_\_\_                           |
-| Ngày:             | 24/11/2026 (ngày chuẩn bị khai báo) |
+| Cấp độ AI (1–5):  | Đề xuất Cấp 5 - sinh viên xác nhận trước khi ký |
+| Ngày:             | 29/11/2026 (bản pre-PDF) |
 | Họ tên sinh viên: | Tống Dương Thái Hòa |
 |                   |                                        |
 | MSSV:             | 23120262 |
@@ -41,7 +41,7 @@ Codex (OpenAI).
 
 *Tick tất cả: [ ] brainstorm [ ] outline [ ] viết nháp [ ] phản hồi [ ] sửa chữa [ ] code [ ] phân tích dữ liệu [ ] thiết kế đồ hoạ [ ] khác (ghi rõ).*
 
-Thiết kế test, sinh JMX và CSV, viết runner, chạy CLI, phân tích số liệu, dựng báo cáo và đề xuất liên tục.
+Brainstorm, outline, viết nháp, phản hồi, sửa chữa, code, phân tích dữ liệu và thiết kế đồ họa. Cụ thể, Codex hỗ trợ thiết kế test, sinh JMX và CSV, viết runner, điều phối CLI, phân tích số liệu, dựng báo cáo, flow chart và Playwright screenshots.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -53,7 +53,13 @@ Thiết kế test, sinh JMX và CSV, viết runner, chạy CLI, phân tích số
 
 *Dán nguyên văn 2–3 prompt quan trọng nhất. Để xem đầy đủ, đính kèm Phụ lục A (prompt_log.md).*
 
-Xem các prompt nguyên văn và thời điểm trong [AI Log](AI-LOG.md).
+Ba prompt chính:
+
+1. `[@mattpocock-skills] Xem yêu cầu bài tập hw05 và lên list toàn bộ cần làm và setup cái software-testing-hw05-performance-testing. Tìm những repo bài tập tương tự trên GitHub để tham khảo trước nữa. Giờ liệt kê đi.`
+2. `[@mattpocock-skills] Làm tasks đi, xong r báo t.`
+3. `[@mattpocock-skills] vậy hãy bắt đầu thực hiện tasks đi, có thắc mắc gì thì hỏi 1 lượt luôn.`
+
+Prompt, output, timestamp và artifact đầy đủ xem tại [AI Log](AI-LOG.md).
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,7 +73,7 @@ Xem các prompt nguyên văn và thời điểm trong [AI Log](AI-LOG.md).
 
 *Càng cụ thể càng tốt. Ví dụ: 'AI sinh TC01–TC15 ở Mục 3.2; tôi viết lại TC04 và TC11; AI KHÔNG đóng góp vào Mục 1, 2, 4, hoặc AI Critique.'*
 
-Codex viết ba plan, dữ liệu thử, script, phần phân tích, lưu đồ và bản nháp AI Critique. Codex chạy các lượt đo trên máy cục bộ. Phần review của sinh viên, tên người thực hiện video và chữ ký do sinh viên xác nhận.
+Codex viết ba plan, dữ liệu tổng hợp, runner, analysis scripts, phần phân tích, flow chart, Playwright capture script, Agent Skill và bản nháp tài liệu. Codex điều phối các lượt JMeter trên máy cục bộ. JMeter và psutil tạo raw samples và resource data. AI không thay sinh viên quay video, xác nhận reflection, ký biểu mẫu hoặc nộp Moodle.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -80,6 +86,8 @@ Codex viết ba plan, dữ liệu thử, script, phần phân tích, lưu đồ 
 ### 5. Cách tôi rà soát / chỉnh sửa / xác minh đầu ra AI:
 
 *Mô tả phương pháp xác minh (chạy test, kiểm tra spec, hỏi TA, tra RFC, đối chiếu ISTQB syllabus, v.v.).*
+
+Bản chuẩn bị để sinh viên review: chạy smoke trước phép đo chính, parse JMX, đối chiếu fixture với API, tính lại percentile từ raw JTL, so JTL với HTML statistics, so run01 với run02, kiểm optimization theo source SUT và dùng preflight để kiểm link, word count, run status và checksum. Sinh viên cần chỉnh câu này theo việc mình thực sự đã kiểm trước khi ký.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

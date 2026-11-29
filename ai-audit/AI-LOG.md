@@ -1,12 +1,12 @@
-# Nhật ký tương tác AI
+# Nhật ký lời nhắc và đầu ra HW05
 
-Múi giờ Việt Nam, UTC+7, ngày 24/11/2026. Công cụ là Codex. Thời điểm ghi theo lúc bắt đầu lượt trong lịch sử chat. Kết quả dạng tệp được dẫn cùng các quyết định và sửa đổi quan sát được.
+Nhật ký dùng múi giờ Việt Nam, UTC+7. Công cụ AI là OpenAI Codex. Output dài được ghi bằng kết luận hiển thị và liên kết tới artifact đầy đủ do lượt đó tạo ra.
 
-## 12:33:02. Đọc đề và dựng khung
+## Lượt 01, 24/11/2026 12:33:02
 
-Prompt nguyên văn.
+### Prompt
 
-````text
+```text
 [@mattpocock-skills](plugin://mattpocock-skills@mattpocock) Xem yêu cầu bài tập [hw05](hw05/) và lên list toàn bộ cần làm và setup cái [software-testing-hw05-performance-testing](hw05/software-testing-hw05-performance-testing/) . Có thể tham khảo từ những hw cũ ví dụ [@Chuẩn bị cấu trúc HW04](thread://01a1e79b-ecdf-79e2-8bf7-1c31ee4291ae?hostId=local) ....
 
 Chỗ đặt issues là ở [https://github.com/tkob-team/eshop-sut](https://github.com/tkob-team/eshop-sut).
@@ -14,38 +14,94 @@ Chỗ đặt issues là ở [https://github.com/tkob-team/eshop-sut](https://git
 Tìm những repo bài tập tương tự trên github để tham khảo trước nữa.
 
 Giờ liệt kê đi.
-````
+```
 
-Đầu ra của Codex là checklist 31 việc, rubric 100 điểm, cấu trúc báo cáo, data, bằng chứng và audit, cùng so sánh bốn repo. Codex đề xuất JMeter và ghi chưa chốt workflow với nhóm. [Checklist ban đầu](https://github.com/henry-banana/software-testing-hw05-performance-testing/blob/4a07b5d/TASKS.md), [Nguồn đã khảo sát](../docs/references.md)
+### Output và kiểm chứng
 
-## 12:39:10. Biểu mẫu và đối chiếu workflow
+Codex lập checklist, rubric 100 điểm, cấu trúc report, data, evidence và AI Audit. JMeter được chọn làm công cụ chính. Output được chuyển thành [TASKS.md](../TASKS.md), [references.md](../docs/references.md) và cấu trúc repo ban đầu. Workflow chưa được xem là chốt cho đến khi đối chiếu teammate.
 
-Prompt nguyên văn.
+## Lượt 02, 24/11/2026 12:39:10
 
-````text
+### Prompt
+
+```text
 Ê copy từ [templates](templates/) 3 cái ai kia cho giống mấy cái hw cũ đi m, xem bạn t nữa [https://github.com/nphoang-itus/hw05-performance-testing](https://github.com/nphoang-itus/hw05-performance-testing)
-````
+```
 
-Codex sao chép nguyên bản AI-03, AI-04 và AI-05 tiếng Việt. Đối chiếu repository của Phúc Hoàng cho thấy luồng search và checkout đã được thành viên đó khai báo. Codex đề xuất duyệt danh sách và kiểm mã đơn vừa tạo trong lịch sử. [Các biểu mẫu](AI-Audit-Report.md), [Workflow](../docs/test-workflow.md)
+### Output và kiểm chứng
 
-## 13:46:25. Thực hiện các task
+Codex chuẩn bị AI-03, AI-04 và AI-05. Repo Phúc Hoàng dùng search và checkout. Workflow của bài này được đổi sang đọc danh sách, product detail, add-to-cart, checkout và xác nhận order mới trong history. [Workflow](../docs/test-workflow.md)
 
-Prompt nguyên văn.
+## Lượt 03, 24/11/2026 13:46:25
 
-````text
+### Prompt
+
+```text
 [@mattpocock-skills](plugin://mattpocock-skills@mattpocock) Làm tasks đi, xong r báo t
-````
+```
 
-Codex triển khai theo các bước dưới đây. Các bước do Codex thực hiện trong một lượt được ghi riêng với prompt của người dùng.
+### Phản hồi bổ sung của sinh viên
 
-| Bước thực tế | Đầu ra và xác minh của Codex |
-| --- | --- |
-| Dựng fixture và chốt hợp đồng API | CSV có 384 danh tính tổng hợp. Lượt đầu bị chặn ở giá product 5. Sửa theo seed EShop. Lượt tiếp theo gặp lỗi Groovy class-file 69 với Java 25. Dùng Java 21 và có 1194 sample smoke, 0 lỗi, đủ sáu label. [Runner](../scripts/run_scenario.py) |
-| Chọn profile và sinh plan | Một workflow cho Load, Stress và Spike, VU dùng tài khoản riêng. Có ba listener và ba dashboard. [Test plans](../test-plans/README.md), [Điều kiện đo](../docs/measurement-protocol.md) |
-| Đo và xác minh JTL | Codex chạy CLI trên máy cục bộ. Giữ JTL, HTML, metadata, CSV tài nguyên. Tra lockout đã có issue và kiểm riêng hành vi sau reset. [Kết quả](../results/README.md), [Hồ sơ lỗi](../bugs/bug-reports.md) |
-| Phân tích và phản biện | Đối chiếu p95 từ JTL và nguồn JMeter. Sửa lỗi đặt nhãn cho `pct1ResTime`, kiểm ảnh hưởng cửa sổ 20000 mẫu và phân loại tối ưu SQLite. [Phân tích AI](AI-Analysis-Draft.md), [Đối chiếu](AI-Analysis-Review.md) |
-| Đề xuất và chuẩn bị demo | Lưu đồ chạy theo commit hoặc theo lịch, đề xuất cách xác nhận regressions, skill dùng lại và kịch bản để sinh viên thu video. [Đề xuất](../docs/continuous-performance-testing.md), [Kịch bản](../docs/demo-video.md) |
+```text
+dùng playwright
+```
 
-Trong lượt thực hiện, người dùng phản hồi nguyên văn `dùng playwright` khi Codex hỏi về cách thu ảnh. Sau phản hồi, Codex thu ảnh endurance lúc 14:10:13, tạo ảnh từ trường trong export DxDiag và thực hiện ba lượt riêng có run ID 20261124-run02 để thu màn hình khi process còn chạy. [Bằng chứng](../evidence/README.md)
+### Output và kiểm chứng
 
-Phần sinh viên cần điền sau khi kiểm thực tế. Ghi nhận xét riêng về fixture, thông số tải, JTL, báo cáo lỗi và đề xuất. Ghi ngày giờ của bất kỳ tương tác AI bổ sung nào theo cùng cấu trúc.
+| Hoạt động | Output | Kiểm chứng |
+| --- | --- | --- |
+| Fixture và smoke | CSV 384 account, runner và smoke | Sửa giá product, dùng Java 21, 1.194 sample, 0 lỗi |
+| Test plan | Load, Stress và Spike JMX | Đúng tên, cùng sáu sampler, ba listener khác nhau |
+| Thực thi | JTL, HTML, console, run metadata và resource CSV | Run status completed, sample count và error count khớp |
+| Endurance | 96 VU, plateau 12 phút | 325.629 sample trong plateau, 0 lỗi, p95 139 ms |
+| AI analysis | Percentile, threshold và optimization review | Sửa p90/p95, so run01 với run02, kiểm code SUT |
+| Evidence | Playwright PNG và plots | Có run ID, timestamp, PID và source data |
+| Hồ sơ | Report, AI Audit, Critique, skill và packaging scripts | Link artifact và Git log |
+
+[Main report](../23120262_Report.md), [results](../results/README.md), [evidence](../evidence/README.md)
+
+## Lượt 04, 29/11/2026, audit trạng thái
+
+### Prompt
+
+```text
+Check chat setup HW05, thư mục hw05 và repo tham khảo. Xem hiện tại ra sao, có cần setup gì thêm không và liệt kê yêu cầu bài tập.
+```
+
+### Output và kiểm chứng
+
+Codex đọc lại chat gốc, local repo, đề và repo tham khảo. Audit xác nhận phần kỹ thuật chính đã có, nhưng local ahead remote 8 commit, hai file phân tích riêng bị xóa và không có PDF hoặc ZIP hiện tại. Toolchain để chạy lại thiếu JMeter và psutil, còn Java 21 vẫn có. Kết luận dùng direct repository inspection và `git ls-remote`.
+
+## Lượt 05, 29/11/2026, lập kế hoạch pre-PDF
+
+### Prompt
+
+```text
+[@mattpocock-skills](plugin://mattpocock-skills@mattpocock) Giờ hãy liệt kê toàn bộ tasks m sẽ làm để hoàn thành 100/100 cái bài này, và tất nhiên t sẽ bổ sung video vào sau đó. Mọi thứ đều dừng ở mức chưa xuất pdf thôi để t còn review lại. Có thể tham khảo lại những cái ai audit từ hw cũ.
+```
+
+### Output và kiểm chứng
+
+Codex đối chiếu AI Audit HW03, HW04 và lập kế hoạch theo rubric. Sinh viên làm rõ rằng hai file phân tích riêng không phải yêu cầu và screenshots tiếp tục dùng Playwright như homework trước.
+
+## Lượt 06, 29/11/2026 22:55:29, thực hiện pre-PDF
+
+### Prompt
+
+```text
+[@mattpocock-skills](plugin://mattpocock-skills@mattpocock) vậy hãy bắt đầu thực hiện tasks đi, có thắc mắc gì thì hỏi 1 lượt luôn
+
+Quyết định kèm theo của sinh viên: hai file AI Analysis riêng không phải yêu cầu; sinh viên chỉ quay video, còn screenshot dùng Playwright như các homework trước.
+```
+
+### Output và kiểm chứng
+
+Codex hợp nhất misinterpretation hunt vào main report, xóa link tới hai file không bắt buộc, cập nhật README và self-assessment, mở rộng AI Audit và Agent Skill, thêm preflight và manifest dry-run. Không xuất PDF, không tạo ZIP cuối và không push. Kết quả được kiểm bằng parser, raw JTL, Markdown link check và Git diff.
+
+## Phần sinh viên cần hoàn tất
+
+- Review và chỉnh phần human judgement, AI Critique và reflection.
+- Xác nhận workflow không trùng toàn nhóm.
+- Xác nhận AI level, tick cam kết cá nhân, điền ngày và ký.
+- Quay video có giọng tiếng Việt và thêm URL, timestamp.
+- Kiểm Moodle, duyệt điểm tự đánh giá, rồi mới xuất PDF và đóng ZIP.

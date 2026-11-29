@@ -12,7 +12,7 @@ Quay khoảng 7 phút. Mở PowerShell hoặc JMeter cạnh Task Manager. Chọn
 | 5:35 đến 6:30 | Endurance. Chỉ cửa sổ 12 phút, RPS, p95, peak working set và thay đổi kích thước lịch sử đơn |
 | 6:30 đến 7:00 | Một nhận định AI đã kiểm lại từ JTL, một đề xuất khả thi và điểm còn giới hạn |
 
-Nếu quay lượt mới, nói rõ đâu là lượt demo và đâu là số liệu trong báo cáo. Để video ở chế độ YouTube Unlisted. Ghi link và mốc minh họa skill vào README và báo cáo. Chụp riêng ba ảnh trong lúc mỗi lượt Load, Stress, Spike chạy và một ảnh dxdiag để nộp cùng hồ sơ.
+Nếu quay lượt mới, nói rõ đâu là lượt demo và đâu là số liệu trong báo cáo. Để video ở chế độ YouTube Unlisted. Ghi link và mốc minh họa skill vào README và báo cáo. Playwright screenshots cho Load, Stress, Spike, Endurance và DxDiag đã có trong hồ sơ. Video vẫn phải cho thấy công cụ và resource monitor trong cùng khung theo yêu cầu đề.
 
 ## Dùng lại bộ chụp Playwright
 
@@ -22,4 +22,4 @@ Nếu quay lượt mới, nói rõ đâu là lượt demo và đâu là số li�
 node scripts/capture_evidence.mjs run results/load/demo-load evidence/load-demo.png 38
 ```
 
-Máy cần Chrome. Ảnh Playwright lấy từ stdout của JMeter và mẫu CPU/RAM theo PID. Khi thu video, có thể dùng Task Manager bên cạnh cửa sổ đang hiển thị JMeter.
+Máy cần Chrome. Ảnh Playwright lấy từ stdout của JMeter và mẫu CPU/RAM theo PID. Khi thu video, dùng Task Manager bên cạnh cửa sổ đang hiển thị JMeter. Screenshot Playwright và video có vai trò khác nhau, vì video bổ sung giọng nói và thao tác của sinh viên.

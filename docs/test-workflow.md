@@ -6,10 +6,10 @@ Lượt đo dùng Windows 11, Node.js 24.16.0, Apache JMeter 5.6.3 và Eclipse T
 
 Đề chỉ định SUT gốc `ttbhanh/eshop-sut`. Lượt đo dùng fork nhóm tại `de0f48f5b40939692e7029943295d44788f617ea`. Hai file backend dùng để đo trùng blob với bản local HW04 tại commit upstream đã dẫn trong ghi chú nguồn. [Ghi chú nguồn](references.md)
 
-Chuẩn bị một bản clone riêng bên ngoài repo bài làm. Backend seed lại SQLite mỗi lần khởi động, vì vậy phải dùng dữ liệu thử có thể bỏ.
+Chuẩn bị một bản clone riêng bên ngoài repo bài làm. Backend seed lại SQLite mỗi lần khởi động, vì vậy phải dùng dữ liệu thử có thể bỏ. Runtime tạm đặt dưới `D:\Cache\Temp`.
 
 ```powershell
-$lab = Join-Path $env:TEMP 'csc13003-hw05-23120262'
+$lab = 'D:\Cache\Temp\csc13003-hw05-23120262'
 New-Item -ItemType Directory -Path $lab -Force | Out-Null
 $sut = Join-Path $lab 'eshop-sut'
 git clone https://github.com/tkob-team/eshop-sut.git $sut

@@ -1,43 +1,90 @@
-# Checklist HW05
+# Checklist HW05 trước khi xuất PDF
 
-## Phạm vi và môi trường
+Checkpoint hiện tại là hoàn thiện toàn bộ nguồn Markdown và bằng chứng kỹ thuật để sinh viên review. Chưa xuất PDF, chưa tạo ZIP cuối và chưa nộp Moodle.
 
-- [ ] Xác nhận deadline, giới hạn tệp trên Moodle và đối chiếu slide môn học.
-- [x] Dùng workflow đặt hàng và xác nhận orderId mới trong lịch sử, đủ ba nhóm API.
-- [x] Đối chiếu với luồng search và checkout của Phúc Hoàng. [Căn cứ](docs/references.md)
-- [ ] Chốt phạm vi với cả nhóm, lưu phản hồi cross-review.
-- [x] Ghim EShop commit, chạy backend riêng, kiểm Node, Java và JMeter. Sửa native SQLite và dùng Java 21.
-- [x] Chuẩn bị 384 tài khoản tổng hợp, xử lý identity theo VU và reset bằng restart. [CSV và cách chạy](data/README.md)
+## 1. Phạm vi và môi trường
 
-## Task 1
+- [x] Ghim SUT tại commit `de0f48f5b40939692e7029943295d44788f617ea`.
+- [x] Dùng một workflow sáu bước bao phủ auth-heavy, read-heavy và transactional.
+- [x] Đối chiếu với workflow search và checkout công khai của Phúc Hoàng. Workflow này khác ở bước đọc danh sách, product detail, add-to-cart và xác nhận `orderId` mới trong lịch sử.
+- [x] Dùng 384 tài khoản tổng hợp, một identity riêng cho mỗi VU đang hoạt động.
+- [x] Chạy backend trên SQLite được seed lại giữa các lượt và dùng Java 21 cho JMeter.
+- [ ] Sinh viên xác nhận phạm vi không trùng với tất cả thành viên còn lại của nhóm.
+- [ ] Sinh viên kiểm deadline và giới hạn tệp trên Moodle.
 
-- [x] Ghi từng bước Codex thiết kế, chọn tham số và chuẩn bị fixture. Đối chiếu hai lần smoke lỗi rồi chạy thành công 1194 request qua sáu sampler.
-- [x] Sinh ba JMX chung workflow, đúng tên và ba loại listener. Commit riêng từng plan.
-- [x] Đo Load, Stress, Spike và kiểm JTL khớp số mẫu, số lỗi với dashboard.
-- [x] Đo endurance 96 VU, giữ cửa sổ plateau 12 phút, đối chiếu p95 và tài nguyên theo thời gian.
-- [x] Tái hiện và xác minh reset lockout ngoài workload trên tài khoản thử. Đối chiếu issue đã có #280.
-- [x] Thu CPU, RAM theo PID, lập bảng phần cứng, chụp Playwright khi các process đang chạy và chụp bản xem dữ liệu DxDiag. [Bằng chứng](evidence/README.md)
-- [x] Đối chiếu hostname với đầu ra terminal HW04 của sinh viên.
-- [ ] Sinh viên tự review ba plan, tham số và kết quả, ghi chỉnh sửa hoặc căn cứ chấp nhận.
-- [ ] Quay demo thật ít nhất 6 phút, tiếng Việt, JMeter và màn hình tài nguyên cùng khung. Đăng YouTube Unlisted và thêm link.
+## 2. Task 1, Load, Stress và Spike
 
-## Task 2
+- [x] Có ba JMX đúng quy ước tên `23120262_{Scenario}_20261124.jmx`.
+- [x] Ba plan dùng cùng sáu sampler và assertion theo response contract.
+- [x] Ba plan dùng ba listener khác nhau: Summary Report, Aggregate Report và View Results Tree.
+- [x] Fixture và request được data-driven bằng CSV.
+- [x] Có smoke thành công 1.194 sample, 0 lỗi, sau hai lần phát hiện lỗi dữ liệu và Java.
+- [x] Có hai lượt Load, Stress và Spike, kèm JTL, HTML, console, metadata và resource CSV.
+- [x] Có Endurance 96 VU với plateau 12 phút, JTL, HTML và số liệu theo phút.
+- [x] Đã tính độc lập sample count, error rate, throughput và percentile từ JTL.
+- [x] Đã ghi rõ 96 VU là mức Stress cao nhất đạt ngưỡng ở cả hai lượt.
+- [x] Đã ghi rõ 384 VU vượt ngưỡng latency dù không có lỗi HTTP hoặc assertion.
+- [x] Có Playwright screenshots cho Load, Stress, Spike, Endurance và thông tin DxDiag.
+- [x] Có bảng phần cứng và hostname TDTHOA.
+- [x] Có hồ sơ lockout, reset và issue đối chiếu.
+- [ ] Sinh viên review các tham số, assertion và kết luận trước khi ký hồ sơ.
+- [ ] Sinh viên quay video YouTube Unlisted tối thiểu 6 phút, có giọng tiếng Việt, công cụ và resource monitor trong cùng khung.
 
-- [x] Dùng Codex phân tích raw JTL và dashboard. Kiểm độc lập số mẫu, p95, tỷ lệ lỗi, RPS và phạm vi percentile.
-- [x] Giữ nhận định AI và giải thích lỗi nhãn `pct1ResTime`, phạm vi cửa sổ và vai trò của p95 theo pha.
-- [x] Đánh giá bốn đề xuất tối ưu theo mã và tài liệu của SUT. [Đối chiếu](ai-audit/AI-Analysis-Review.md)
-- [ ] Sinh viên tự đọc lại raw log, chỉnh phần nhận xét và viết AI Critique 200 đến 300 từ của mình.
+## 3. Task 2, AI analysis và misinterpretation hunt
 
-## Task 3 và Agent Skill
+- [x] Giữ claim AI và phần sửa trực tiếp trong báo cáo chính, không phụ thuộc file phân tích riêng.
+- [x] Sửa lỗi gọi `pct1ResTime` là p95. Trên Load, trường này là p90 9 ms, còn p95 toàn JTL là 11 ms.
+- [x] Phân biệt percentile toàn lượt, theo pha và theo sampler.
+- [x] Phân biệt HTTP success với đạt performance threshold.
+- [x] So sánh run01 và run02 để tránh kết luận từ một lần đo.
+- [x] Phân loại đề xuất index, SQLite WAL, connection pool và caching theo mã SUT.
+- [x] Có AI Critique 200 đến 300 từ để sinh viên review.
+- [ ] Sinh viên chỉnh giọng văn và xác nhận AI Critique phản ánh nhận định của mình.
 
-- [x] Đề xuất pipeline theo dõi commit, trigger, cặp baseline/candidate, p95 và xử lý nhiễu.
-- [x] Viết Agent Skill dùng lại và kiểm cú pháp. Ghi worked example từ smoke thật.
-- [ ] Quay đoạn demo sử dụng skill cho một nhóm endpoint hoàn chỉnh. Có thể gộp trong video Task 1 và ghi mốc thời gian.
+## 4. Task 3, Continuous Performance Testing
 
-## Hồ sơ và nộp bài
+- [x] Có flow chart.
+- [x] Có commit filter và scheduled full run.
+- [x] Có cặp baseline và candidate dùng cùng fixture, runtime và runner.
+- [x] Có p95 regression gate, error gate và sample minimum.
+- [x] Có retry, đảo thứ tự chạy và quy tắc xác nhận hai trên ba lượt.
+- [x] Có thảo luận cost, false alarm, noise và giới hạn fixture.
 
-- [x] Công khai JMX, CSV, runner và skill. Commit theo bước, xuất Git log.
-- [x] Có báo cáo, AI Audit, prompt log, bản nháp AI Critique và ba mẫu tiếng Việt. Đã xuất sáu PDF review và đóng gói ZIP review có JTL kiểm SHA256.
-- [ ] Rà điền, xác nhận phần sinh viên trong AI Audit, chốt cấp AI và ký các biểu mẫu.
-- [ ] Điền điểm tự chấm, link video và dùng PDF đã rà. Nén lại thành `23120262_HW05_AI_Performance_<SelfAssessedGrade>.zip`.
-- [ ] Giải nén và kiểm đủ hồ sơ. Nộp Moodle theo hạn hiển thị và chuẩn bị vấn đáp 5 đến 7 phút.
+## 5. Agent Skill
+
+- [x] Có `SKILL.md` với phạm vi, input, output, workflow và guardrails.
+- [x] Có worked example dùng order workflow thật.
+- [x] Có checklist xác minh raw JTL và report.
+- [x] Có kịch bản demo end-to-end.
+- [ ] Sinh viên quay đoạn dùng skill trong video và ghi timestamp.
+
+## 6. AI Audit và biểu mẫu
+
+- [x] Có Mandatory Disclosure.
+- [x] Có AI Audit Report, AI Log và contribution matrix.
+- [x] AI Log ghi prompt, output, thời gian, artifact và cách kiểm chứng.
+- [x] AI-03 được điền phần có căn cứ.
+- [x] AI-04 có bản nháp suy ngẫm dựa trên bằng chứng để sinh viên review.
+- [x] AI-05 đánh dấu các mục có thể kiểm chứng và để riêng cam kết cá nhân.
+- [x] Không dùng file phân tích Task 2 riêng. Claim và correction được giữ trực tiếp trong main report và AI Audit.
+- [ ] Sinh viên xác nhận AI level, review phần suy ngẫm, điền ngày và ký biểu mẫu.
+
+## 7. Quality gate pre-PDF
+
+- [x] Parse được ba JMX và đủ sáu sampler.
+- [x] Các run chính có `status=completed`, JTL và HTML index.
+- [x] Có script preflight kiểm artifact, link, word count và SHA256 JTL.
+- [x] Có manifest dry-run, chưa cần PDF.
+- [x] Requirements liệt kê đủ dependency của runner, plot và PDF exporter.
+- [x] Tài liệu setup dùng `D:\Cache\Temp` cho runtime tạm.
+- [ ] Chạy lại preflight sau khi sinh viên điền video và biểu mẫu.
+
+## 8. Chờ sau khi sinh viên review
+
+- [ ] Điền video URL và timestamp vào README, report và kịch bản demo.
+- [ ] Chốt điểm tự đánh giá ba chữ số.
+- [ ] Xuất sáu PDF cuối.
+- [ ] Tạo `23120262_HW05_AI_Performance_<SelfAssessedGrade>.zip`.
+- [ ] Giải nén và kiểm manifest, link, checksum và dung lượng.
+- [ ] Push các commit còn local lên public repository.
+- [ ] Nộp Moodle và chuẩn bị vấn đáp 5 đến 7 phút.

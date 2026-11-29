@@ -14,39 +14,39 @@ Dữ kiện để sinh viên rà. Tài khoản, mật khẩu và địa chỉ tr
 
 ## 1. Trước khi dùng AI
 
-- [ ] Đã xác nhận Cấp độ AI cho bài tập này.
+- [ ] Đã xác nhận Cấp độ AI cho bài tập này. Sinh viên xác nhận trước khi ký.
 
-- [ ] Dùng tài khoản Claude Pro tự chọn (không phải tài khoản cá nhân).
+- [ ] Dùng tài khoản Claude Pro tự chọn (không phải tài khoản cá nhân). Không áp dụng, bài dùng OpenAI Codex.
 
-- [ ] Đã đọc Thoả thuận AI của môn học.
+- [ ] Đã đọc Thoả thuận AI của môn học. Sinh viên xác nhận.
 
-- [ ] Hiểu rõ artifact nào KHÔNG được sinh bằng AI.
+- [ ] Hiểu rõ artifact nào KHÔNG được sinh bằng AI. Sinh viên xác nhận.
 
 ## 2. Trong khi dùng AI
 
-- [ ] Không nhập dữ liệu cá nhân của bạn, khách hàng, bệnh nhân.
+- [x] Không nhập dữ liệu cá nhân của bạn, khách hàng, bệnh nhân. Fixture dùng identity tổng hợp.
 
-- [ ] Không paste nguyên si tài liệu có bản quyền lên AI.
+- [x] Không paste nguyên si tài liệu có bản quyền lên AI. Tài liệu môn học do sinh viên cung cấp được đọc trong workspace.
 
-- [ ] Không paste code công ty / code open-source giới hạn license.
+- [x] Không paste code công ty / code open-source giới hạn license. SUT là repository môn học được cấp cho bài tập.
 
-- [ ] Đã ghi mọi prompt + phản hồi AI vào prompt_log.md có timestamp.
+- [x] Đã ghi prompt, phản hồi, timestamp và artifact vào `AI-LOG.md`.
 
 ## 3. Trước khi nộp bài
 
-- [ ] Mọi artifact AI sinh đã được gắn tag trong AI Audit Report.
+- [x] Mọi artifact AI sinh đã được phân loại trong AI Audit Report.
 
-- [ ] Mọi trích dẫn AI đã được xác minh (nguồn thực sự tồn tại).
+- [x] Các link nguồn kỹ thuật chính đã được kiểm và được nối tới artifact sở hữu claim.
 
-- [ ] Mọi code AI sinh đã được thực thi và test.
+- [x] Runner, JMX, analysis và capture code đã được dùng trong các run hoặc preflight.
 
-- [ ] AI Critique 200–300 chữ đã có trong báo cáo.
+- [x] AI Critique 200–300 chữ đã có. Sinh viên review giọng văn trước khi ký.
 
-- [ ] Đoạn Mandatory Disclosure ở cuối báo cáo.
+- [x] Đã có Mandatory Disclosure trong main report.
 
-- [ ] Đính kèm AI Use Disclosure Form.
+- [x] Đã chuẩn bị AI-03 trong thư mục AI Audit.
 
-- [ ] Sẵn sàng cho vấn đáp ngẫu nhiên 5–7 phút tuần kế nộp bài.
+- [ ] Sẵn sàng cho vấn đáp ngẫu nhiên 5–7 phút tuần kế nộp bài. Sinh viên xác nhận.
 
 ## 4. Cam đoan Cuối cùng
 
