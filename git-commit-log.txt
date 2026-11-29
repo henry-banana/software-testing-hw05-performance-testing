@@ -16,3 +16,7 @@ ba7aef6 2026-11-24T13:56:55+07:00 Add Stress JMeter plan for order workflow
 be020e8 2026-11-24T14:18:46+07:00 Audit AI interactions and verify percentile interpretation
 0a50bd1 2026-11-24T14:23:27+07:00 Capture live performance and hardware evidence with Playwright
 dffd9af 2026-11-24T14:23:27+07:00 Assemble HW05 performance report and review packaging
+9dd66ee 2026-11-24T14:23:55+07:00 Save HW05 submission commit log
+f5f4bdc 2026-11-29T23:05:08+07:00 docs: complete HW05 pre-PDF review sources
+7c46651 2026-11-29T23:05:12+07:00 docs: strengthen API performance testing skill
+9dd31e6 2026-11-29T23:05:17+07:00 feat: add HW05 preflight and packaging checks
