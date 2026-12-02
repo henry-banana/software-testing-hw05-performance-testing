@@ -22,3 +22,4 @@ f5f4bdc 2026-11-29T23:05:08+07:00 docs: complete HW05 pre-PDF review sources
 9dd31e6 2026-11-29T23:05:17+07:00 feat: add HW05 preflight and packaging checks
 84a104c 2026-11-29T23:05:31+07:00 docs: refresh HW05 commit log
 2395016 2026-12-02T09:19:28+07:00 docs: integrate HW05 video and finalize submission sources
+c22a82e 2026-12-02T09:19:28+07:00 docs: refresh HW05 submission commit log
