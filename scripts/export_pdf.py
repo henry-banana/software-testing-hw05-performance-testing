@@ -2,8 +2,9 @@
 
 import argparse
 import re
+from html import escape, unescape
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 import fitz
 from markdown_it import MarkdownIt
@@ -28,7 +29,7 @@ h3 {font-size: 11.5pt;}
 p {margin: 0 0 6pt;}
 table {border-collapse: collapse; width: 100%; font-size: 9pt; margin-bottom: 10pt;}
 th, td {border: 0.6pt solid #bac8d5; padding: 4pt; vertical-align: top;}
-th {background: #eaf2f9; text-align: left;}
+th {color: #173451; text-align: left;}
 a {color: #0a5488; text-decoration: underline;}
 img {max-width: 100%; max-height: 205pt;}
 blockquote {color: #354c62; margin-left: 10pt;}
@@ -46,9 +47,23 @@ def render(parser, source):
         relative = unquote(match.group(1))
         if "://" in relative:
             return match.group(0)
-        return f'src="{(source.parent / relative).resolve().relative_to(ROOT).as_posix()}"'
+        path = (source.parent / relative).resolve().relative_to(ROOT)
+        size = ' width="120"' if path == Path("ai-audit/signature.png") else ""
+        return f'src="{escape(path.as_posix(), quote=True)}"{size}'
 
-    return re.sub(r'src="([^"]+)"', image_src, html)
+    def link_href(match):
+        url = urlsplit(unescape(match.group(1)))
+        if url.scheme or url.netloc or not url.path:
+            return match.group(0)
+        target = (source.parent / unquote(url.path)).resolve()
+        if target in SOURCES:
+            destination = target.with_suffix(".pdf").name
+        else:
+            destination = "../" + target.relative_to(ROOT).as_posix()
+        return f'href="{escape(destination, quote=True)}"'
+
+    html = re.sub(r'src="([^"]+)"', image_src, html)
+    return re.sub(r'href="([^"]+)"', link_href, html)
 
 
 def export(source, output, fonts, review):

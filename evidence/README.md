@@ -13,6 +13,6 @@ Các ảnh live hiển thị đầu ra thật từ CLI JMeter bên cạnh số C
 
 Ảnh chạy tải là ảnh trình duyệt của một bảng theo dõi CLI và tài nguyên tiến trình. Ảnh phần cứng là bản xem các trường trong export DxDiag.
 
-## Smoke của Agent Skill trong video
+## Smoke bổ sung cho Agent Skill
 
-Lượt `video-20261202-090307-303` chạy 2 VU trên cùng SUT commit với các phép đo chính. Raw JTL có 1.164 mẫu và 0 lỗi, gồm 194 mẫu thành công cho mỗi sampler. Bằng chứng này dùng để đối chiếu quy trình demo. [Workflow trong video ở 0:35](https://youtu.be/ktweJnWoA6o?t=35), [raw JTL](agent-skill-demo/smoke.jtl), [metadata](agent-skill-demo/run.json), [CPU và RAM](agent-skill-demo/resources.csv)
+Lượt smoke dùng cùng SUT commit và workflow với các phép đo chính. [Raw JTL](agent-skill-demo/smoke.jtl), [metadata](agent-skill-demo/run.json), [CPU và RAM](agent-skill-demo/resources.csv)

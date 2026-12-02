@@ -20,7 +20,6 @@
 | Cấp độ AI (1–5):  | Cấp 4 theo thỏa thuận sử dụng AI của môn |
 | Ngày:             | 30/11/2026 |
 | Họ tên sinh viên: | Tống Dương Thái Hòa |
-|                   |                                        |
 | MSSV:             | 23120262 |
 
 ## 2. Câu hỏi Khai báo

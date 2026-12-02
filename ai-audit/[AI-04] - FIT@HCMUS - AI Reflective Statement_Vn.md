@@ -19,7 +19,7 @@
 | Thành viên nhóm (nếu là nhóm): | Bài cá nhân |
 | Họ tên sinh viên:              | Tống Dương Thái Hòa |
 | MSSV:                          | 23120262 |
-| Ngày nộp:                      |                                        |
+| Ngày nộp:                      | 02/12/2026 (ngày lập hồ sơ nộp) |
 
 ## 2. Câu hỏi Suy ngẫm
 

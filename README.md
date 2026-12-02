@@ -18,7 +18,7 @@ Bài cá nhân MSSV 23120262. Backend EShop được kiểm trên commit `de0f48
 | Resource ceiling quan sát | Node working set cao nhất 202,30 MiB. Chưa chạm giới hạn bộ nhớ cấu hình |
 | Issue | FR-02, 1 lỗi đã ghi nhận. HW05 dẫn issue hiện có và kèm bằng chứng riêng của lượt kiểm |
 | Evidence | Playwright screenshots ghép console JMeter thật với CPU và RAM đọc theo PID |
-| Video | [Demo HW05 trên YouTube](https://youtu.be/ktweJnWoA6o), Unlisted, 6 phút 41 giây. [Workflow của Agent Skill](https://youtu.be/ktweJnWoA6o?t=35) |
+| Video | [Demo HW05 trên YouTube](https://youtu.be/ktweJnWoA6o) |
 
 [Runbook](docs/test-workflow.md), [JMX](test-plans/README.md), [CSV](data/workflow.csv), [JTL và HTML](results/README.md), [Evidence](evidence/README.md)
 
@@ -42,5 +42,5 @@ Bài cá nhân MSSV 23120262. Backend EShop được kiểm trên commit `de0f48
 | Spike testing | 20 | 20 | So sánh tải nền, đỉnh và hồi phục qua hai lượt. Có dữ liệu mẫu của View Results Tree. [Spike](23120262_Report.md#26-spike) |
 | AI analysis và misinterpretation hunt | 10 | 10 | Đối chiếu percentile với JTL, sửa cách đọc p90/p95 và đánh giá đề xuất tối ưu. [Task 2](23120262_Report.md#3-task-2-ai-analysis-và-misinterpretation-hunt) |
 | Continuous Performance Testing | 10 | 10 | Flow chart, baseline và candidate, ngưỡng hồi quy, đo lặp và đánh đổi chi phí. [Đề xuất pipeline](docs/continuous-performance-testing.md) |
-| Agent Skill | 10 | 10 | Skill tái sử dụng, worked example và smoke demo qua đủ sáu sampler. [Agent Skill](.agents/skills/api-performance-testing/SKILL.md), [video ở 0:35](https://youtu.be/ktweJnWoA6o?t=35), [raw JTL demo](evidence/agent-skill-demo/smoke.jtl) |
+| Agent Skill | 10 | 10 | Skill tái sử dụng, worked example và smoke qua đủ sáu sampler. [Agent Skill](.agents/skills/api-performance-testing/SKILL.md), [raw JTL](evidence/agent-skill-demo/smoke.jtl) |
 | **Tổng** | **100** | **100** | **Điểm tự đánh giá 100/100** |

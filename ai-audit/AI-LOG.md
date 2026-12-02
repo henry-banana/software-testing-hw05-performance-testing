@@ -133,7 +133,7 @@ Chuẩn bị kịch bản có lời thoại và lệnh thực thi theo từng đ
 
 ### Kết quả
 
-Codex chuẩn bị lời thoại, lệnh PowerShell và lời nhắc sử dụng Agent Skill. Các lệnh chạy lại dùng môi trường và thư mục kết quả riêng. Lượt thử trước khi quay dừng khi bộ nhớ khả dụng xuống dưới ngưỡng của runner.
+Codex chuẩn bị lời thoại, lệnh PowerShell và lời nhắc sử dụng Agent Skill.
 
 ## Lượt 10. Tích hợp video và bằng chứng demo
 
@@ -147,4 +147,4 @@ Codex chuẩn bị lời thoại, lệnh PowerShell và lời nhắc sử dụng
 
 ### Kết quả
 
-Codex xác minh video mở được qua liên kết, ở chế độ Unlisted, dài 6 phút 41 giây và xác định mốc hiển thị workflow của Agent Skill. Raw JTL của lượt smoke demo có sáu sampler, 1.164 mẫu và 0 lỗi. Hồ sơ giữ phần demo riêng với các lượt đo dùng cho báo cáo. [Báo cáo của lượt demo](../23120262_Report.md#5-agent-skill), [raw JTL demo](../evidence/agent-skill-demo/smoke.jtl)
+Codex gắn link video do tác giả cung cấp, kiểm tra JTL và đối chiếu các tài liệu với rubric. [Báo cáo chính](../23120262_Report.md), [bảng tự đánh giá](../README.md#tự-đánh-giá)
