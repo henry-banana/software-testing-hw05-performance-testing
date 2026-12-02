@@ -14,9 +14,9 @@
 
 Tham khảo bố cục và cách thu bằng chứng. Workflow, prompt, script, tham số, số liệu và nhận xét của HW05 được làm theo phạm vi của sinh viên.
 
-Trong README, Phúc Hoàng ghi phương án A gồm login, tìm và xem chi tiết sản phẩm, thêm giỏ, checkout. Luồng này trùng phần chính với đề xuất ban đầu của HW05 23120262. Khi thống nhất phạm vi trong nhóm, dùng [phương án đặt hàng và kiểm lịch sử đơn](test-workflow.md#workflow-đang-đề-xuất) để đối chiếu. [README của Phúc Hoàng](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/README.md), [tài liệu chọn endpoint](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/docs/endpoint-proposal.md)
+Trong README, Phúc Hoàng ghi phương án A gồm login, tìm và xem chi tiết sản phẩm, thêm giỏ, checkout. Luồng này trùng phần chính với đề xuất ban đầu của HW05 23120262. Dùng [workflow đặt hàng và kiểm lịch sử đơn](test-workflow.md#workflow-đã-dùng-để-đo) để đối chiếu. [README của Phúc Hoàng](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/README.md), [tài liệu chọn endpoint](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/docs/endpoint-proposal.md)
 
-Điểm đáng áp dụng là ghi riêng giả thuyết kỹ thuật và kết quả đo. Repo của Phúc Hoàng cũng tách nhật ký prompt nguyên văn và AI Audit có phần sinh viên nhận xét. Khi chuẩn bị runner cho Windows, áp dụng ý tưởng xác minh backend sau khi khởi động và quản lý PID của đúng bản thử. [Cách ghi prompt log](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/scripts/ailog.py), [script khởi động SUT](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/scripts/start-sut.sh)
+Repo của Phúc Hoàng tách prompt log khỏi AI Audit và ghi riêng giả thuyết kỹ thuật với kết quả đo. Runner cho Windows áp dụng cách kiểm backend đã sẵn sàng sau khi khởi động và theo dõi PID của đúng bản thử. [Cách ghi prompt log](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/scripts/ailog.py), [script khởi động SUT](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/scripts/start-sut.sh)
 
 ## SUT và công cụ
 

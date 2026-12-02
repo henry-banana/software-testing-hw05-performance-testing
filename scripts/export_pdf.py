@@ -88,7 +88,7 @@ def main():
     args.add_argument("--output", type=Path, required=True)
     args.add_argument("--fonts", type=Path, default=Path("C:/Windows/Fonts"))
     args.add_argument("--final", action="store_true",
-                      help="export final artwork after student review and evidence")
+                      help="export PDFs without a draft label")
     values = args.parse_args()
     values.output.mkdir(parents=True, exist_ok=True)
     for source in SOURCES:

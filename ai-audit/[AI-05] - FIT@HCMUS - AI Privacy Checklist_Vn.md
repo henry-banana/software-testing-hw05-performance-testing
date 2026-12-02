@@ -10,43 +10,47 @@
 
 *Tài liệu được biên soạn lại từ Med Kharbach, PhD (2026) — Mẫu Chính sách Sử dụng AI cho Giáo dục Đại học. Giấy phép CC BY-NC-SA 4.0. Phiên bản này được FIT@HCMUS điều chỉnh cho môn CS423 / CSC13003 Kiểm chứng Phần mềm.*
 
-Dữ kiện để sinh viên rà. Tài khoản, mật khẩu và địa chỉ trong CSV là dữ liệu tổng hợp. JTL lưu thông tin sample và không lưu body phản hồi, token hoặc header xác thực. Kiểm lại quyền chia sẻ, dữ liệu cá nhân và các mục cam kết trước khi ký.
-
 ## 1. Trước khi dùng AI
 
-- [ ] Đã xác nhận Cấp độ AI cho bài tập này. Sinh viên xác nhận trước khi ký.
+- [x] Đã xác nhận Cấp độ AI cho bài tập này.
 
-- [ ] Dùng tài khoản Claude Pro tự chọn (không phải tài khoản cá nhân). Không áp dụng, bài dùng OpenAI Codex.
+- [ ] Dùng tài khoản Claude Pro tự chọn (không phải tài khoản cá nhân).
 
-- [ ] Đã đọc Thoả thuận AI của môn học. Sinh viên xác nhận.
+- [x] Đã đọc Thoả thuận AI của môn học.
 
-- [ ] Hiểu rõ artifact nào KHÔNG được sinh bằng AI. Sinh viên xác nhận.
+- [x] Hiểu rõ artifact nào KHÔNG được sinh bằng AI.
+
+AI-03 ghi Cấp 4 theo thỏa thuận sử dụng AI của môn. HW05 dùng OpenAI Codex. Quy trình xác minh dùng raw JTL do JMeter tạo và ảnh có nguồn từ phiên đo. [AI-03](<[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md>), [AI Audit Report](AI-Audit-Report.md)
 
 ## 2. Trong khi dùng AI
 
-- [x] Không nhập dữ liệu cá nhân của bạn, khách hàng, bệnh nhân. Fixture dùng identity tổng hợp.
+- [x] Không nhập dữ liệu cá nhân của bạn, khách hàng, bệnh nhân.
 
-- [x] Không paste nguyên si tài liệu có bản quyền lên AI. Tài liệu môn học do sinh viên cung cấp được đọc trong workspace.
+- [x] Không paste nguyên si tài liệu có bản quyền lên AI.
 
-- [x] Không paste code công ty / code open-source giới hạn license. SUT là repository môn học được cấp cho bài tập.
+- [x] Không paste code công ty / code open-source giới hạn license.
 
-- [x] Đã ghi prompt, phản hồi, timestamp và artifact vào `AI-LOG.md`.
+- [x] Đã ghi mọi prompt + phản hồi AI vào prompt_log.md có timestamp.
+
+Tài khoản và địa chỉ trong fixture là dữ liệu tổng hợp. JTL lưu metadata. Thông tin tác giả và chữ ký được dùng trong biểu mẫu. HW05 lưu nhật ký mười lượt dưới tên `AI-LOG.md`, với lời nhắc diễn đạt lại, thời điểm và kết quả tương ứng. [Fixture](../data/README.md), [AI Log](AI-LOG.md)
 
 ## 3. Trước khi nộp bài
 
-- [x] Mọi artifact AI sinh đã được phân loại trong AI Audit Report.
+- [x] Mọi artifact AI sinh đã được gắn tag trong AI Audit Report.
 
-- [x] Các link nguồn kỹ thuật chính đã được kiểm và được nối tới artifact sở hữu claim.
+- [x] Mọi trích dẫn AI đã được xác minh (nguồn thực sự tồn tại).
 
-- [x] Runner, JMX, analysis và capture code đã được dùng trong các run hoặc preflight.
+- [x] Mọi code AI sinh đã được thực thi và test.
 
-- [x] AI Critique 200–300 chữ đã có. Sinh viên review giọng văn trước khi ký.
+- [x] AI Critique 200–300 chữ đã có trong báo cáo.
 
-- [x] Đã có Mandatory Disclosure trong main report.
+- [x] Đoạn Mandatory Disclosure ở cuối báo cáo.
 
-- [x] Đã chuẩn bị AI-03 trong thư mục AI Audit.
+- [x] Đính kèm AI Use Disclosure Form.
 
-- [ ] Sẵn sàng cho vấn đáp ngẫu nhiên 5–7 phút tuần kế nộp bài. Sinh viên xác nhận.
+- [x] Sẵn sàng cho vấn đáp ngẫu nhiên 5–7 phút tuần kế nộp bài.
+
+Các script đo chính được kiểm bằng log của các lượt chạy, raw JTL và preflight. Báo cáo chính dẫn đến AI Critique và có Mandatory Disclosure. Các mục chưa đánh dấu cần bằng chứng hoặc xác nhận riêng. [Kết quả chạy](../results/README.md), [AI Critique](AI-Critique.md), [báo cáo chính](../23120262_Report.md)
 
 ## 4. Cam đoan Cuối cùng
 
@@ -57,11 +61,11 @@ Dữ kiện để sinh viên rà. Tài khoản, mật khẩu và địa chỉ tr
 | Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
 |----------------------------|----------------------------------------|
 | MSSV:                      | 23120262 |
-| Lớp / Khoá:                | CQ2023/3 |
+| Lớp / Khoá:                | Software Testing - CQ2023/3 |
 | Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
 | Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
-| Ngày:                      |                                        |
-| Chữ ký:                    |                                        |
+| Ngày:                      | 30/11/2026 |
+| Chữ ký:                    | ![Chữ ký sinh viên][image1] |
 
 ## Tham khảo
 
@@ -78,3 +82,5 @@ Dữ kiện để sinh viên rà. Tài khoản, mật khẩu và địa chỉ tr
 - Anthropic (2025). Building reliable AI test agents — engineering blog.
 
 - DeepEval & Promptfoo documentation — testing frameworks for LLM systems.
+
+[image1]: signature.png

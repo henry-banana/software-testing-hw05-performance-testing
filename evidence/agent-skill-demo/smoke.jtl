@@ -1,0 +1,1165 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796177017196,101,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,93,0,58
+1796177017196,101,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,93,0,58
+1796177017669,4,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,4,0,0
+1796177017669,3,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177017680,4,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,4,0,0
+1796177017680,3,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,3,0,0
+1796177017688,5,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,5,0,0
+1796177017688,4,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,4,0,0
+1796177017695,9,05 Checkout,200,OK,load-01-add016 1-2,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177017695,13,05 Checkout,200,OK,load-01-add016 1-1,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,13,0,0
+1796177017707,6,06 Order history,200,OK,load-01-add016 1-2,text,true,,411,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,6,0,0
+1796177017710,4,06 Order history,200,OK,load-01-add016 1-1,text,true,,411,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177017770,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177017775,3,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177017775,4,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177017780,3,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177017781,3,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177017785,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177017786,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177017790,3,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,3,0,0
+1796177017789,9,05 Checkout,200,OK,load-01-add016 1-1,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177017794,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177017799,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,554,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177017803,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,554,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177017859,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177017864,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177017864,3,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177017868,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177017868,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177017872,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177017871,3,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,3,0,0
+1796177017875,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177017875,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177017884,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,696,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177017877,9,05 Checkout,200,OK,load-01-add016 1-2,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177017887,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,696,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177017946,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177017946,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177017951,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177017951,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177017954,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177017954,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177017957,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177017958,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177017961,9,05 Checkout,200,OK,load-01-add016 1-1,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177017961,13,05 Checkout,200,OK,load-01-add016 1-2,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,13,0,0
+1796177017971,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,838,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177017975,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,838,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018035,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018039,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018038,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018042,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177018042,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018045,3,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,3,0,0
+1796177018045,4,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,4,0,0
+1796177018050,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018049,9,05 Checkout,200,OK,load-01-add016 1-1,text,true,,312,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177018053,9,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177018059,4,06 Order history,200,OK,load-01-add016 1-1,text,true,,980,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177018064,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,981,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018122,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018125,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018125,4,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,4,0,0
+1796177018130,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018130,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177018134,3,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,3,0,0
+1796177018134,3,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,3,0,0
+1796177018138,3,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018138,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177018142,9,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177018148,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,1123,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018153,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,1124,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018209,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018211,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018213,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018215,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177018216,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177018217,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177018218,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018220,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018221,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177018223,10,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,10,0,0
+1796177018231,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,1266,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018235,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,1267,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018288,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018290,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018292,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018294,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018295,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177018298,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177018297,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177018300,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177018300,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177018302,8,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177018308,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,1410,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018311,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,1411,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018366,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018369,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018371,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018372,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177018374,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177018374,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018376,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018377,6,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,6,0,0
+1796177018384,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018384,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,1554,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018388,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177018394,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,1553,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018442,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018445,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018448,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177018450,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018452,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177018456,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018459,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,1697,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018459,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018462,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177018464,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177018465,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177018472,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,1696,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177018516,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018519,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177018521,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177018523,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177018525,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018525,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018529,3,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177018534,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,1840,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018534,3,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,3,0,0
+1796177018538,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018541,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177018547,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,1839,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177018600,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018603,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018603,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018606,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018606,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177018609,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018609,3,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,3,0,0
+1796177018613,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018612,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018615,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018620,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,1983,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018623,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,1982,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018678,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018679,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018681,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177018682,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177018682,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177018684,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177018684,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177018686,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018686,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018689,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018694,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,2126,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018697,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,2125,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018756,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018760,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177018760,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018763,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177018763,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018765,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018765,3,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,3,0,0
+1796177018768,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018768,9,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177018771,10,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,10,0,0
+1796177018778,4,06 Order history,200,OK,load-01-add016 1-2,text,true,,2269,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177018782,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,2268,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018836,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018839,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018840,3,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177018845,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177018844,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018847,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018848,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177018851,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018850,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018854,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177018858,4,06 Order history,200,OK,load-01-add016 1-1,text,true,,2411,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177018863,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,2412,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177018921,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177018922,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177018925,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018925,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177018928,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177018928,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177018930,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177018930,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177018932,8,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177018941,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,2555,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177018933,11,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,11,0,0
+1796177018945,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,2554,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019001,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177019001,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177019005,3,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019005,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019008,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177019008,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177019011,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019011,3,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,3,0,0
+1796177019013,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177019022,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,2697,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177019015,10,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,10,0,0
+1796177019026,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,2698,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177019082,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019084,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019085,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019087,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019087,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177019089,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019089,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177019092,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019091,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177019094,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177019098,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,2840,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177019101,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,2841,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177019156,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177019160,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019164,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019167,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019167,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177019169,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177019171,6,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,6,0,0
+1796177019178,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177019178,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,2983,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019181,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019183,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177019189,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,2984,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177019239,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019242,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019244,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019246,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019247,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177019250,4,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177019254,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,3126,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177019255,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019257,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177019259,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019262,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177019268,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,3127,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019309,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177019313,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019317,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019319,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019321,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177019321,6,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,6,0,0
+1796177019327,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,3269,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177019328,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019331,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177019334,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019336,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177019344,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,3270,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019387,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019390,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019393,3,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177019397,3,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,3,0,0
+1796177019401,10,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,10,0,0
+1796177019401,10,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177019412,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,3412,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177019412,3,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177019416,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177019419,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019421,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177019427,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,3413,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019475,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019478,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019481,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019483,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019484,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177019489,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019491,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,3555,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019492,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019494,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177019497,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019499,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177019504,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,3556,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019552,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177019556,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019557,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019559,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019561,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177019564,5,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,5,0,0
+1796177019569,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,3698,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019569,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019572,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177019574,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019576,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177019582,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,3699,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019624,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019627,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019629,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019631,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019633,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177019640,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,3841,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019641,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019644,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019646,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177019648,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019650,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177019656,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,3842,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019705,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019708,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019710,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177019712,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019714,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177019716,6,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,6,0,0
+1796177019722,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,3984,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019722,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019725,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177019727,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019728,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177019734,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,3985,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019784,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019787,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019789,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019790,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019792,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177019792,7,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,7,0,0
+1796177019799,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,4127,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019799,3,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177019802,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177019804,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019805,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177019810,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,4128,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177019860,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177019862,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019864,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019865,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019867,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177019870,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177019873,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177019873,7,06 Order history,200,OK,load-01-add016 1-1,text,true,,4270,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,7,0,0
+1796177019881,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177019883,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019884,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177019890,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,4271,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019940,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177019943,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019945,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177019947,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177019948,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177019948,8,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,8,0,0
+1796177019956,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,4414,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177019957,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177019959,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177019961,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177019963,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177019971,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,4415,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020015,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020017,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020019,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020021,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020022,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020027,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,4557,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020029,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020031,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020033,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020034,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177020037,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020043,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,4558,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020083,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020086,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177020088,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020090,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020092,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177020099,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,4700,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177020102,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020104,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020106,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020108,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020110,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020116,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,4701,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020163,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020166,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020167,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177020169,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020171,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020176,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177020177,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,4843,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020179,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020181,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020182,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177020184,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020190,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,4844,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020238,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177020242,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020245,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020247,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177020250,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177020250,7,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,7,0,0
+1796177020258,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177020258,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,4986,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020261,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020263,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020265,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020271,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,4987,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020319,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020321,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020322,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020323,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177020325,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020330,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,5129,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020332,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020334,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020335,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020337,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020338,3,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177020341,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,5130,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020392,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020394,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020396,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177020397,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020398,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177020401,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020403,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,5272,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020403,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177020405,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177020408,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020409,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177020414,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,5273,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020465,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020468,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020470,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177020473,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020474,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177020475,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177020478,6,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,6,0,0
+1796177020484,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,5415,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020484,3,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177020487,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020489,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020495,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,5416,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020546,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177020549,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177020550,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020551,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177020552,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020553,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020554,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020556,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020555,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177020558,9,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,9,0,0
+1796177020564,4,06 Order history,200,OK,load-01-add016 1-1,text,true,,5558,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177020568,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,5559,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020620,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020623,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020624,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020625,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020626,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177020628,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177020630,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,5702,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020631,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020632,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020633,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020634,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177020638,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,5701,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020692,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020694,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020695,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020696,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020697,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020697,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020698,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177020698,4,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,4,0,0
+1796177020703,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177020702,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,5845,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020704,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177020707,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,5844,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020760,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020762,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020763,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020764,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020765,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177020766,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177020765,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020767,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020766,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177020768,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177020772,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,5987,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177020775,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,5988,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020827,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020829,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020831,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020832,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020833,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020834,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177020836,5,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,5,0,0
+1796177020841,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020841,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,6130,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020843,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020845,3,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177020848,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,6131,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020896,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020898,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020899,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020901,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020902,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177020907,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020909,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,6273,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020909,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177020910,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177020912,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020913,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020918,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,6274,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177020964,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177020967,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177020969,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177020971,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177020972,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020979,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,6416,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177020981,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177020983,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177020986,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177020989,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177020991,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177020997,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,6417,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177021034,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021036,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177021038,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021040,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021041,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177021048,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,6559,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021056,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021059,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021060,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021062,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177021064,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021069,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,6560,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021106,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177021109,3,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,3,0,0
+1796177021112,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021114,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021115,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177021122,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,6702,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021129,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177021131,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177021131,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021133,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021134,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021138,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,6703,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021183,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021185,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021187,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021188,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021189,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021194,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,6845,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021198,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021200,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021201,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021202,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021203,3,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177021207,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,6846,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021248,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021250,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021251,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021253,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021254,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021260,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,6988,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021265,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021267,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021268,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021270,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021271,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021275,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,6989,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021317,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021319,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021320,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021322,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021323,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021327,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021328,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,7131,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021330,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177021331,0,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,0,0,0
+1796177021332,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177021333,3,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177021336,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,7132,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021382,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021384,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021386,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177021387,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021388,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021392,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021393,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,7274,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021394,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021396,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021397,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021399,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021403,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,7275,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021447,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021449,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021450,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021451,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021452,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,313,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021456,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,7417,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021457,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021459,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177021459,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021460,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021461,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021465,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,7419,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021518,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177021521,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021521,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177021523,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177021523,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177021524,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177021524,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177021526,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021525,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021528,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021531,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,7561,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021534,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,7563,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021586,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021588,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021587,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177021590,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021591,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021592,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021593,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021593,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021594,4,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,4,0,0
+1796177021598,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,7707,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021598,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021603,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,7705,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021653,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177021656,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021658,0,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,0,0,0
+1796177021659,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021660,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021665,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021666,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,7851,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021667,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021669,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177021670,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177021671,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021676,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,7849,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021723,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177021724,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021726,0,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,0,0,0
+1796177021727,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021728,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177021730,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177021734,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,7995,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021735,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021737,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177021738,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177021739,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177021742,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,7993,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021791,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177021793,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177021794,0,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,0,0,0
+1796177021795,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021797,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021802,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,8139,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021802,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177021804,0,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177021805,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177021806,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177021807,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177021811,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,8137,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021856,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021859,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021860,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021862,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177021863,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021865,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021867,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,8283,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021868,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021869,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021870,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021872,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021876,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,8281,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177021922,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177021924,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021926,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021927,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021928,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021929,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177021932,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,8427,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021933,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021934,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177021935,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021936,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177021941,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,8425,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021987,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177021990,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177021991,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177021992,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177021993,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177021999,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,8571,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177021998,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177022001,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022003,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022004,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022006,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022011,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,8569,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022056,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022058,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177022060,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022062,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022063,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022069,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,8715,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177022073,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177022075,0,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177022076,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177022076,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022077,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177022080,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,8713,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022128,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022130,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022131,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022132,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022133,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177022134,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177022134,5,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,5,0,0
+1796177022139,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022139,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,8859,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022141,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177022141,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177022145,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,8857,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177022193,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177022197,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022198,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022199,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022201,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022207,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,9003,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177022208,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022211,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022213,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022214,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022216,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177022220,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,9001,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022262,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022265,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177022267,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177022270,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022272,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022279,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,9147,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177022279,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177022283,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022285,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022287,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177022289,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022295,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,9145,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022342,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022344,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177022346,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022348,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177022349,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022353,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177022355,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,9291,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022356,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177022358,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022360,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022361,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022367,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,9289,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022417,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022420,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022421,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022422,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022423,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022426,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177022429,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,9435,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022430,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022432,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022434,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022435,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022442,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,9433,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022488,4,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177022492,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177022495,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177022498,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022500,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022502,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177022507,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,9579,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022507,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177022509,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022511,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022512,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022519,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,9577,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022562,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022565,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022567,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022569,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022570,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022577,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,9723,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177022580,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022583,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022585,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022587,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022589,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022595,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,9721,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177022633,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022635,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022637,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177022640,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022642,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022648,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,9867,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022651,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022653,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177022655,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022657,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022658,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022664,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,9865,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177022710,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022713,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177022714,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022715,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022716,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177022720,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,10011,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022724,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177022726,0,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177022727,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022728,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022730,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177022734,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,10009,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177022774,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022776,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022778,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022779,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022780,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022786,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,10155,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177022789,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022791,0,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177022792,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177022793,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022794,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022799,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,10153,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022845,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177022847,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022849,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022851,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022852,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177022856,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022858,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,10300,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022859,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022861,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022862,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177022864,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177022869,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,10298,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022918,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022921,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022922,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022923,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022924,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022926,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177022929,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,10444,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022930,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022931,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022933,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022934,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177022940,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,10442,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177022990,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022993,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022993,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177022994,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177022995,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177022996,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022997,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177022999,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177022997,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177023000,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177023003,4,06 Order history,200,OK,load-01-add016 1-2,text,true,,10588,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177023007,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,10586,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177023062,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177023065,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177023065,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177023068,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023068,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177023069,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177023071,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023072,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177023071,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177023074,7,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177023079,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,10732,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177023082,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,10730,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023138,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023138,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177023141,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023141,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023143,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023143,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023145,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023145,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177023147,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023147,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177023152,4,06 Order history,200,OK,load-01-add016 1-2,text,true,,10876,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177023156,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,10874,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177023213,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023214,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023216,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023216,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023217,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023217,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023218,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023218,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023219,8,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177023219,11,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,11,0,0
+1796177023227,4,06 Order history,200,OK,load-01-add016 1-1,text,true,,11018,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177023230,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,11020,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023286,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023289,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023291,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023292,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023292,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177023294,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177023296,7,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,7,0,0
+1796177023301,4,06 Order history,200,OK,load-01-add016 1-2,text,true,,11164,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,4,0,0
+1796177023304,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177023306,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023307,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023313,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,11162,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177023357,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177023361,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177023364,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023366,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023367,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177023374,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,11308,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177023374,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177023378,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023380,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023382,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023383,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177023390,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,11306,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177023432,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023434,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023435,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023436,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023438,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023444,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,11452,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023452,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023455,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177023457,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023459,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023460,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023466,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,11450,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023512,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023515,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023516,2,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,2,0,0
+1796177023518,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023519,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023524,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,11596,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023525,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023528,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023530,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023531,2,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177023533,6,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177023540,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,11594,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023583,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023585,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023587,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023588,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023590,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177023595,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,11740,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023601,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177023603,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023604,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023605,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023606,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177023610,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,11738,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177023656,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023658,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023659,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023660,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023662,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023667,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,11884,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177023667,3,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,3,0,0
+1796177023671,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023672,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023674,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023675,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177023679,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,11882,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023723,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023726,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023728,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023729,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023731,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177023736,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023736,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,12028,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177023739,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023740,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023741,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023742,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023747,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,12026,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023799,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023801,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023803,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023804,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023805,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177023808,4,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,4,0,0
+1796177023812,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,12172,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023813,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023814,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177023816,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023817,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177023822,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,12170,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023874,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023877,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177023878,0,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,0,0,0
+1796177023879,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177023879,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023883,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023885,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,12316,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177023886,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023888,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177023889,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177023889,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177023893,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,12314,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177023947,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177023948,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177023949,2,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177023950,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177023951,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177023952,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177023952,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023953,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177023953,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023954,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177023958,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,12460,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177023960,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,12458,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177024015,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024017,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024018,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024019,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,2,0,0
+1796177024021,8,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,8,0,0
+1796177024021,10,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,10,0,0
+1796177024030,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,12604,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177024032,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177024034,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177024037,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024039,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177024045,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,12602,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177024089,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024092,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024093,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024094,2,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024096,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177024101,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024102,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,12748,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177024103,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177024105,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024106,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024107,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177024111,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,12746,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024161,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024163,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024164,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024166,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024167,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177024168,6,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,6,0,0
+1796177024173,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,12892,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177024174,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024176,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024177,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177024178,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177024182,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,12890,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177024232,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024235,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024236,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024237,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024238,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024239,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177024240,5,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,5,0,0
+1796177024245,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024245,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,13036,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024247,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177024247,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177024252,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,13034,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024302,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024305,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024307,0,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,0,0,0
+1796177024308,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177024308,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177024308,5,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,5,0,0
+1796177024314,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,13180,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024314,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024315,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024316,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024317,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177024320,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,13178,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0
+1796177024370,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024371,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024372,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024373,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024374,3,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177024378,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,13324,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024379,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024380,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024381,0,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,0,0,0
+1796177024382,0,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177024382,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177024385,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,13322,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024438,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024440,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024440,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024441,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024442,0,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177024442,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177024442,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024443,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024443,4,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177024444,5,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177024447,3,06 Order history,200,OK,load-01-add016 1-2,text,true,,13468,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177024450,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,13466,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024507,2,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024510,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177024510,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024511,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024513,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177024512,2,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,2,0,0
+1796177024513,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177024514,4,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,4,0,0
+1796177024518,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024518,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,13612,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024519,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177024524,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,13610,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024572,3,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024575,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024576,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024577,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024578,5,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,5,0,0
+1796177024578,6,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,6,0,0
+1796177024584,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,13756,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024584,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024585,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024586,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024587,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177024592,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,13754,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024639,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024641,0,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,0,0,0
+1796177024641,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024642,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024643,3,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177024646,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024647,1,06 Order history,200,OK,load-01-add016 1-2,text,true,,13900,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024647,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024648,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024649,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024650,3,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,3,0,0
+1796177024653,1,06 Order history,200,OK,load-01-add016 1-1,text,true,,13898,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024706,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024706,1,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024707,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024707,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024708,1,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,1,0,0
+1796177024708,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024709,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024709,1,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024710,4,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,4,0,0
+1796177024710,6,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,6,0,0
+1796177024714,3,06 Order history,200,OK,load-01-add016 1-1,text,true,,14042,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,3,0,0
+1796177024716,2,06 Order history,200,OK,load-01-add016 1-2,text,true,,14044,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,1,0,0
+1796177024772,2,01 Login,200,OK,load-01-add016 1-1,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,2,0,0
+1796177024772,1,01 Login,200,OK,load-01-add016 1-2,text,true,,651,242,2,2,http://127.0.0.1:3000/api/login,1,0,0
+1796177024774,1,02 Product list,200,OK,load-01-add016 1-2,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024774,1,02 Product list,200,OK,load-01-add016 1-1,text,true,,1238,129,2,2,http://127.0.0.1:3000/api/products,1,0,0
+1796177024775,1,03 Product detail,200,OK,load-01-add016 1-2,text,true,,480,131,2,2,http://127.0.0.1:3000/api/products/2,1,0,0
+1796177024775,2,03 Product detail,200,OK,load-01-add016 1-1,text,true,,451,131,2,2,http://127.0.0.1:3000/api/products/1,2,0,0
+1796177024777,0,04 Add to cart,200,OK,load-01-add016 1-2,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,0,0,0
+1796177024777,1,04 Add to cart,200,OK,load-01-add016 1-1,text,true,,294,373,2,2,http://127.0.0.1:3000/api/cart,1,0,0
+1796177024778,7,05 Checkout,200,OK,load-01-add016 1-2,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,7,0,0
+1796177024778,11,05 Checkout,200,OK,load-01-add016 1-1,text,true,,314,407,2,2,http://127.0.0.1:3000/api/checkout,11,0,0
+1796177024785,5,06 Order history,200,OK,load-01-add016 1-2,text,true,,14188,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,5,0,0
+1796177024789,2,06 Order history,200,OK,load-01-add016 1-1,text,true,,14186,294,2,2,http://127.0.0.1:3000/api/orders/my-orders,2,0,0

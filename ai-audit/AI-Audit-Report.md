@@ -1,100 +1,59 @@
-# AI Audit Report
+# AI Audit Report - HW05 Performance Testing
 
-## Khai báo AI
+| Mục | Thông tin |
+| --- | --- |
+| Môn | CSC13003 Kiểm chứng Phần mềm |
+| Bài tập | HW05-AI Performance Testing |
+| Tác giả bài làm | Tống Dương Thái Hòa, 23120262 |
+| Phiên đo | 24/11/2026, UTC+07:00 |
+| SUT đã đo | EShop, commit `de0f48f5b40939692e7029943295d44788f617ea` |
+| Cấp độ AI | Cấp 4, AI hỗ trợ sản xuất theo thỏa thuận sử dụng AI của môn |
+
+## Khai báo sử dụng AI
 
 > I use AI tools for the following tasks.
 
-OpenAI Codex hỗ trợ đọc đề, khảo sát SUT, thiết kế workflow, sinh CSV và JMX, viết runner, điều phối JMeter CLI, phân tích raw JTL, kiểm lại percentile, chuẩn bị báo cáo, đề xuất Continuous Performance Testing và xây Agent Skill. Các run được thực thi trên máy cục bộ TDTHOA theo yêu cầu của sinh viên 23120262. Apache JMeter, Node.js, Python và psutil tạo dữ liệu thực thi. Playwright dựng screenshots từ console thật và resource sample theo PID.
+OpenAI Codex hỗ trợ đọc đề, đối chiếu workflow, tạo fixture và JMX, viết runner, điều phối JMeter CLI, phân tích JTL, ghi hồ sơ lỗi, soạn báo cáo và AI Critique, đề xuất Continuous Performance Testing và viết Agent Skill. Tác giả bài làm giao các đầu việc, chọn Playwright để thu ảnh và xác định cách dùng bằng chứng trong hồ sơ. Đề HW05 yêu cầu các năng lực Bloom-AI G9.2 (Apply), G9.3 (Analyse), G9.4 (Collaborate) và G9.6 (Disrupt). [Nhật ký lời nhắc và đầu ra](AI-LOG.md)
 
-Sinh viên chịu trách nhiệm review kết luận, chỉnh AI Critique và reflection theo nhận định của mình, xác nhận AI level, quay video, ký biểu mẫu, chọn điểm tự đánh giá và nộp bài.
+## Tương tác và sản phẩm
 
-## Nhật ký tương tác
+AI Log ghi mười lượt với mốc bắt đầu theo giờ Việt Nam, công cụ, yêu cầu và kết quả. Yêu cầu được diễn đạt lại từ lời nhắc thực tế, còn kết quả được tóm tắt kèm bằng chứng.
 
-OpenAI Codex là công cụ AI chính. Thời gian dùng UTC+7. Prompt, output hiển thị, artifact và cách kiểm chứng được ghi trong [AI-LOG.md](AI-LOG.md).
-
-### Lượt 01, đọc đề và dựng khung
-
-`2026-11-24T12:33:02+07:00`
-
-- Codex đọc đề HW05, đối chiếu repo cũ, đề xuất JMeter, workflow, cấu trúc evidence và checklist.
-- Rubric và deliverable được kiểm trực tiếp với đề Markdown trích từ PDF.
-- Workflow ban đầu được thay sau khi đối chiếu bài của Phúc Hoàng.
-
-### Lượt 02, biểu mẫu và đối chiếu workflow
-
-`2026-11-24T12:39:10+07:00`
-
-- Codex chuẩn bị AI-03, AI-04 và AI-05 theo mẫu môn học.
-- Workflow được đổi sang đọc danh sách, product detail, add-to-cart, checkout và xác nhận order mới trong history để khác phương án search công khai của teammate.
-
-### Lượt 03, thực thi các task
-
-`2026-11-24T13:46:25+07:00`
-
-- Codex tạo fixture, runner, ba JMX và smoke profile.
-- Smoke phát hiện giá product sai và Java 25 không chạy Groovy assertion. Bản đo cuối dùng fixture đã kiểm và Java 21.
-- JMeter tạo Load, Stress, Spike, Endurance JTL và HTML report. psutil tạo resource CSV.
-- Phân tích độc lập sửa lỗi gọi `pct1ResTime` là p95 và phân biệt metric toàn lượt với metric theo phase.
-- Theo yêu cầu `dùng playwright`, Codex tạo screenshots từ console và resource data có timestamp, PID và run ID.
-
-### Lượt 04, audit trạng thái và lập kế hoạch pre-PDF
-
-`2026-11-29`
-
-- Codex đọc lại chat gốc, repo local, đề bài và repo tham khảo.
-- Audit phát hiện local ahead remote 8 commit, hai file phân tích riêng bị xóa, PDF và ZIP review cũ không còn trong `hw05`.
-- Sinh viên xác nhận hai file phân tích riêng không phải deliverable và chọn tiếp tục dùng Playwright screenshots như các homework trước.
-
-### Lượt 05, hoàn thiện nguồn pre-PDF
-
-`2026-11-29T22:55:29+07:00`
-
-- Codex hợp nhất AI claim và phần correction vào main report, bỏ dependency vào hai file phân tích riêng.
-- Checklist, README, report, AI Audit, biểu mẫu, Agent Skill, runbook và quality gate được cập nhật.
-- Không xuất PDF, không tạo ZIP cuối và không push.
-
-## Phân loại đóng góp
-
-| Artifact | Công cụ hoặc người thực hiện | Kiểm chứng |
+| Đầu ra | Nguồn tạo | Căn cứ |
 | --- | --- | --- |
-| CSV, JMX, runner và analysis scripts | Codex hỗ trợ thiết kế và viết | Git log, smoke, JTL, HTML và preflight |
-| Load, Stress, Spike và Endurance samples | Apache JMeter thực thi trên SUT local | Raw JTL, console, metadata và HTML report |
-| CPU và RAM | psutil đọc theo PID Node và Java | `resources.csv`, timestamp và run metadata |
-| Screenshots | Playwright dựng từ console thật, resource sample và DxDiag fields | PNG, source CSV, console và JSON |
-| Phân tích và báo cáo | Codex soạn từ raw artifact | Script tính lại, metric JSON và link nguồn |
-| Review cá nhân, reflection, AI Critique cuối | Sinh viên 23120262 | Xác nhận trước khi ký và xuất PDF |
-| Video, chữ ký, điểm tự đánh giá và nộp Moodle | Sinh viên 23120262 | Video Unlisted, biểu mẫu đã ký và Moodle |
+| Workflow, CSV, JMX, runner và assertion | Codex soạn theo đề và backend đã ghim | [Workflow](../docs/test-workflow.md), [CSV](../data/workflow.csv), [test plans](../test-plans/README.md) |
+| Request samples, JTL và HTML dashboard | Apache JMeter 5.6.3 chạy trên Temurin 21.0.10 với EShop chạy bằng Node.js 24.16.0 | [Bảy lượt đo](../results/README.md) |
+| Số CPU và RAM | psutil lấy mẫu process Node và Java theo PID | [Evidence index](../evidence/README.md) |
+| Ảnh cho bốn profile và thông tin máy | Playwright chụp trang hiển thị console JMeter và mẫu tài nguyên trong lúc chạy. Ảnh phần cứng hiển thị dữ liệu chọn từ DxDiag XML | [Ảnh và dữ liệu nguồn](../evidence/README.md), [phần cứng](../evidence/hardware.md) |
+| Phân tích và ngưỡng tải | Codex diễn giải JTL và đối chiếu số tính bằng Python với dashboard và các lượt lặp | [Script phân tích](../scripts/analyze_jtl.py), [báo cáo chính](../23120262_Report.md) |
+| Pipeline và Agent Skill | Codex soạn flow chart, quy tắc regression, trade-off và worked example | [Đề xuất pipeline](../docs/continuous-performance-testing.md), [Agent Skill](../.agents/skills/api-performance-testing/SKILL.md) |
+| Hồ sơ AI | Codex tổng hợp yêu cầu, kết quả và sai lệch kỹ thuật từ nhật ký làm việc và dữ liệu đo | [AI Log](AI-LOG.md), [AI Critique](AI-Critique.md), [Git log](../git-commit-log.txt) |
 
-## Cách xác minh đầu ra AI
+## Sai lệch đã phát hiện và cách sửa
 
-- Parse JMX bằng XML và kiểm đúng sáu sampler, listener và filename.
-- Chạy smoke trước phép đo chính thức.
-- Tính lại p95, error rate và RPS từ raw JTL.
-- So raw JTL với JMeter HTML statistics.
-- So run01 với run02 để nhận diện run-to-run variation.
-- Đối chiếu optimization với query và storage hiện tại của SUT.
-- Dùng checksum để phát hiện JTL bị thay đổi khi đóng gói.
-- Quét link, placeholder, word count và dữ liệu nhạy cảm trước PDF.
-
-## Công cụ và dữ liệu
-
-| Công cụ | Mục đích |
+| Đầu ra hoặc nhận định ban đầu | Bằng chứng và kết quả sửa |
 | --- | --- |
-| OpenAI Codex | Thiết kế, code, phân tích, review và tài liệu |
-| Apache JMeter 5.6.3 | Sinh request sample, JTL và HTML report |
-| Java Temurin 21.0.10 | Runtime JMeter đã xác minh |
-| Node.js 24.16.0 | Chạy backend EShop |
-| Python | Runner, JTL analysis, plot và preflight |
-| psutil | CPU và working set theo PID |
-| Playwright | Screenshot console, resource data, hardware fields và issue |
+| Giá fixture product ID 5 là 2.500.000 | Seed trả 4.000.000. Codex cập nhật fixture rồi chạy lại smoke. [Báo cáo chính](../23120262_Report.md) |
+| Kiểm `jmeter -v` đủ để chọn runtime | Groovy assertion lỗi trên Java 25. JMeter chạy đủ sáu sampler với Java 21. Smoke cuối có 1.194 sample, 0 lỗi. [Runbook](../docs/test-workflow.md) |
+| `pct1ResTime` là p95 | Ở Load run01, đây là p90 9 ms. Tính nearest rank từ toàn bộ 8.622 sample cho p95 11 ms. [JTL](../results/load/20261124-run01/load.jtl), [dashboard statistics](../results/load/20261124-run01/html/statistics.json) |
+| p95 trên dashboard Stress áp dụng cho toàn lượt | Dashboard dùng 20.000 sample cuối và báo 1.496,95 ms. Nearest rank trên 87.602 sample gốc cho p95 813 ms. [JTL](../results/stress/20261124-run01/stress.jtl), [dashboard statistics](../results/stress/20261124-run01/html/statistics.json) |
+| Tải cao vẫn đạt vì 0 lỗi | Stress run01 ở 384 VU có p95 Checkout 1.764 ms. Bậc 192 VU đạt ở run01 và vượt ngưỡng ở run02. Bậc 96 VU đạt ở cả hai lượt. [Stress run01](../results/stress/20261124-run01/metrics.json), [Stress run02](../results/stress/20261124-run02/metrics.json) |
+| Throughput trung bình Endurance là tải duy trì đều | Plateau 12 phút ở 96 VU có trung bình 452,26 request/s, phút cuối còn 391,00 request/s. Từng phút vẫn đạt ngưỡng đã đặt cho p95 trên mỗi endpoint và tỷ lệ lỗi. [Endurance theo phút](../results/endurance/20261124-run01/metrics.json) |
 
-Fixture chỉ dùng tài khoản, password, địa chỉ và order tổng hợp. JTL không lưu response body, token hoặc authorization header.
+## Đánh giá đề xuất tối ưu
 
-## Biểu mẫu
+- **Index order history.** Trên bản sao SQLite để kiểm query plan, index theo user và thứ tự đơn đổi `SCAN orders` thành `SEARCH orders USING INDEX`. Chưa có phép đo tải cho mức cải thiện latency. [Query plan](../evidence/sqlite-query-plan.json)
+- **SQLite WAL.** Có thể thử trong phép đo đối chứng với cùng fixture và profile. Baseline ghi nhận `journal_mode=delete`. [Query plan](../evidence/sqlite-query-plan.json)
+- **PostgreSQL connection pool.** Đề xuất không áp dụng cho baseline SQLite. Cache order history còn cần thiết kế invalidation vì checkout tạo dữ liệu mới liên tục. [Phân tích optimization](../23120262_Report.md#32-đánh-giá-optimization)
 
-- [AI-03, Khai báo sử dụng AI](<[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md>)
-- [AI-04, Bài suy ngẫm](<[AI-04] - FIT@HCMUS - AI Reflective Statement_Vn.md>)
-- [AI-05, Bảng kiểm quyền riêng tư](<[AI-05] - FIT@HCMUS - AI Privacy Checklist_Vn.md>)
+## Dữ liệu và khả năng truy vết
+
+CSV chứa tài khoản, mật khẩu và địa chỉ tổng hợp dành cho SUT thử nghiệm. JTL ghi metadata của từng sample, gồm latency, response code và cờ thành công. Cấu hình JTL loại body phản hồi và header xác thực. Thông tin tác giả và ảnh chữ ký nằm trong các biểu mẫu khai báo. Preflight kiểm ba JMX, trạng thái bảy lượt đo, link nội bộ, giới hạn từ của AI Critique và SHA-256 của JTL. [Fixture](../data/README.md), [preflight](../scripts/preflight.py)
+
+## Phụ lục
+
+- [AI Log](AI-LOG.md)
 - [AI Critique](AI-Critique.md)
-
-Trạng thái hiện tại là pre-PDF. Sinh viên cần review nội dung mang tính cá nhân, xác nhận AI level, điền ngày và ký trước khi xuất bản cuối.
+- [AI-03 - Khai báo sử dụng AI](<[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md>)
+- [AI-04 - Bài suy ngẫm về sử dụng AI](<[AI-04] - FIT@HCMUS - AI Reflective Statement_Vn.md>)
+- [AI-05 - Bảng kiểm quyền riêng tư](<[AI-05] - FIT@HCMUS - AI Privacy Checklist_Vn.md>)

@@ -1,2 +1,3 @@
-*.jtl -text
+*.jtl -text whitespace=cr-at-eol
 results/**/resources.csv -text
+evidence/agent-skill-demo/resources.csv -text whitespace=cr-at-eol

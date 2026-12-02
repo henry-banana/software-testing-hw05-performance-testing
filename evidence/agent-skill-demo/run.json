@@ -1,0 +1,22 @@
+{
+  "scenario": "smoke",
+  "run_id": "video-20261202-090307-303",
+  "sut_commit": "de0f48f5b40939692e7029943295d44788f617ea",
+  "plan": "23120262_Load_20261124.jmx",
+  "node": "v24.16.0",
+  "java": "openjdk 21.0.10 2026-01-20 LTS",
+  "jmeter": "5.6.3",
+  "fixture_rows": 384,
+  "hostname": "tdthoa",
+  "operator": "PowerShell video demo",
+  "behavior": "Disposable local EShop seeded anew by startup",
+  "overrides": [
+    "-Jnum_threads_1=2",
+    "-Jramp_time_1=1",
+    "-Jduration_1=10"
+  ],
+  "status": "completed",
+  "started_at": "2026-12-02T09:03:21.997+07:00",
+  "jmeter_start_ms": 1796177014251,
+  "finished_at": "2026-12-02T09:03:48.055+07:00"
+}

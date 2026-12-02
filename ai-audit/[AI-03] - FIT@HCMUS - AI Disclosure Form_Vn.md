@@ -16,9 +16,9 @@
 |-------------------|----------------------------------------|
 | Môn học:          | CS423 / CSC13003 – Kiểm chứng Phần mềm |
 | Mã bài tập:       | HW05-AI |
-| Tên bài tập:      | HW05 Performance Testing |
-| Cấp độ AI (1–5):  | Đề xuất Cấp 5 - sinh viên xác nhận trước khi ký |
-| Ngày:             | 29/11/2026 (bản pre-PDF) |
+| Tên bài tập:      | Performance Testing |
+| Cấp độ AI (1–5):  | Cấp 4 theo thỏa thuận sử dụng AI của môn |
+| Ngày:             | 30/11/2026 |
 | Họ tên sinh viên: | Tống Dương Thái Hòa |
 |                   |                                        |
 | MSSV:             | 23120262 |
@@ -29,87 +29,43 @@
 
 *Liệt kê mọi công cụ AI dùng cho bài tập này (ví dụ AI Tool (e.g., ChatGPT, Claude, Gemini), ChatGPT, GitHub Copilot, Cursor, Gemini).*
 
-Codex (OpenAI).
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+OpenAI Codex hỗ trợ đọc đề, thiết kế test, viết script, phân tích JTL và biên tập hồ sơ. Apache JMeter tạo request sample, raw JTL và HTML report. psutil đo CPU và RAM theo PID. Playwright chụp ảnh từ console và số liệu tài nguyên trong lúc chạy. [AI Audit Report](AI-Audit-Report.md)
 
 ### 2. Giai đoạn nào của bài tập có dùng AI:
 
 *Tick tất cả: [ ] brainstorm [ ] outline [ ] viết nháp [ ] phản hồi [ ] sửa chữa [ ] code [ ] phân tích dữ liệu [ ] thiết kế đồ hoạ [ ] khác (ghi rõ).*
 
-Brainstorm, outline, viết nháp, phản hồi, sửa chữa, code, phân tích dữ liệu và thiết kế đồ họa. Cụ thể, Codex hỗ trợ thiết kế test, sinh JMX và CSV, viết runner, điều phối CLI, phân tích số liệu, dựng báo cáo, flow chart và Playwright screenshots.
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+[x] brainstorm [x] outline [x] viết nháp [x] phản hồi [x] sửa chữa [x] code [x] phân tích dữ liệu [x] thiết kế đồ hoạ [x] khác. Codex còn hỗ trợ điều phối JMeter CLI và chuẩn bị script thu ảnh bằng chứng.
 
 ### 3. Prompt / nhiệm vụ chính cho AI:
 
 *Dán nguyên văn 2–3 prompt quan trọng nhất. Để xem đầy đủ, đính kèm Phụ lục A (prompt_log.md).*
 
-Ba prompt chính:
+Trích nguyên văn phần yêu cầu liên quan từ hai lượt làm việc.
 
-1. `[@mattpocock-skills] Xem yêu cầu bài tập hw05 và lên list toàn bộ cần làm và setup cái software-testing-hw05-performance-testing. Tìm những repo bài tập tương tự trên GitHub để tham khảo trước nữa. Giờ liệt kê đi.`
-2. `[@mattpocock-skills] Làm tasks đi, xong r báo t.`
-3. `[@mattpocock-skills] vậy hãy bắt đầu thực hiện tasks đi, có thắc mắc gì thì hỏi 1 lượt luôn.`
+> dùng playwright
 
-Prompt, output, timestamp và artifact đầy đủ xem tại [AI Log](AI-LOG.md).
+> vậy hãy bắt đầu thực hiện tasks đi, có thắc mắc gì thì hỏi 1 lượt luôn
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+Nhật ký ghi thời điểm và kết quả của từng lượt. Các yêu cầu trong nhật ký được diễn đạt lại để dễ đọc. [AI Log](AI-LOG.md)
 
 ### 4. Phần cụ thể AI đóng góp:
 
 *Càng cụ thể càng tốt. Ví dụ: 'AI sinh TC01–TC15 ở Mục 3.2; tôi viết lại TC04 và TC11; AI KHÔNG đóng góp vào Mục 1, 2, 4, hoặc AI Critique.'*
 
-Codex viết ba plan, dữ liệu tổng hợp, runner, analysis scripts, phần phân tích, flow chart, Playwright capture script, Agent Skill và bản nháp tài liệu. Codex điều phối các lượt JMeter trên máy cục bộ. JMeter và psutil tạo raw samples và resource data. AI không thay sinh viên quay video, xác nhận reflection, ký biểu mẫu hoặc nộp Moodle.
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+Codex soạn ba file JMX cho Load, Stress và Spike, CSV dành cho 384 tài khoản tổng hợp, runner, script phân tích JTL và script thu bằng chứng. Codex cũng hỗ trợ thực thi các lượt đo, soạn báo cáo, AI Critique, đề xuất pipeline và Agent Skill. Số liệu thực thi đến từ JMeter và bộ thu mẫu tài nguyên. [Test plan](../test-plans/README.md), [kết quả đo](../results/README.md), [bảng đóng góp](AI-Audit-Report.md#tương-tác-và-sản-phẩm)
 
 ### 5. Cách tôi rà soát / chỉnh sửa / xác minh đầu ra AI:
 
 *Mô tả phương pháp xác minh (chạy test, kiểm tra spec, hỏi TA, tra RFC, đối chiếu ISTQB syllabus, v.v.).*
 
-Bản chuẩn bị để sinh viên review: chạy smoke trước phép đo chính, parse JMX, đối chiếu fixture với API, tính lại percentile từ raw JTL, so JTL với HTML statistics, so run01 với run02, kiểm optimization theo source SUT và dùng preflight để kiểm link, word count, run status và checksum. Sinh viên cần chỉnh câu này theo việc mình thực sự đã kiểm trước khi ký.
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+Quy trình kiểm chứng dùng smoke qua đủ sáu sampler, đối chiếu giá fixture với API và kiểm lại runtime sau lỗi Groovy. p95 được tính bằng nearest rank từ JTL gốc và so với dashboard. Hai lượt Stress được đối chiếu trước khi kết luận về ngưỡng tải. SHA-256 dùng để kiểm tính toàn vẹn của bảy JTL. [Báo cáo chính](../23120262_Report.md), [cách sửa các sai lệch](AI-Audit-Report.md#sai-lệch-đã-phát-hiện-và-cách-sửa)
 
 ### 6. Trích dẫn (nếu môn yêu cầu):
 
 *Môn Kiểm chứng Phần mềm dùng phong cách IEEE. Ví dụ: Anthropic. (2026). AI Tool (e.g., ChatGPT, Claude, Gemini) \[Large language model\]. https://claude.ai*
 
-OpenAI. (2026). Codex [AI coding agent]. https://openai.com/codex/
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+[1] OpenAI, Codex [AI coding agent], các phiên làm việc ngày 24, 29 và 30/11/2026. [Nhật ký sử dụng AI](AI-LOG.md)
 
 ## 3. Cam đoan Trung thực
 
@@ -120,11 +76,11 @@ OpenAI. (2026). Codex [AI coding agent]. https://openai.com/codex/
 | Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
 |----------------------------|----------------------------------------|
 | MSSV:                      | 23120262 |
-| Lớp / Khoá:                | CQ2023/3 |
+| Lớp / Khoá:                | Software Testing - CQ2023/3 |
 | Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
 | Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
-| Ngày:                      |                                        |
-| Chữ ký:                    |                                        |
+| Ngày:                      | 30/11/2026 |
+| Chữ ký:                    | ![Chữ ký sinh viên][image1] |
 
 ## Tham khảo
 
@@ -141,3 +97,5 @@ OpenAI. (2026). Codex [AI coding agent]. https://openai.com/codex/
 - Anthropic (2025). Building reliable AI test agents — engineering blog.
 
 - DeepEval & Promptfoo documentation — testing frameworks for LLM systems.
+
+[image1]: signature.png

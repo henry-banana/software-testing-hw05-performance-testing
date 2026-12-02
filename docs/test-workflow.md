@@ -24,7 +24,7 @@ Nếu npm 12 báo đã chặn script cài native SQLite và kiểm tra bằng No
 
 ## Workflow đã dùng để đo
 
-Mục tiêu là đặt hàng và xác nhận đơn mới xuất hiện trong lịch sử. Luồng tìm sản phẩm rồi checkout đã xuất hiện trong README của thành viên Phúc Hoàng. Xác nhận phạm vi với cả nhóm và lưu phản hồi cross-review trước khi nộp. [Workflow của Phúc Hoàng](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/README.md#workflow-under-test-endpoint-option-a)
+Mục tiêu là đặt hàng và xác nhận đơn mới xuất hiện trong lịch sử. Workflow công khai của Phúc Hoàng dùng bước search trước checkout. [Workflow của Phúc Hoàng](https://github.com/nphoang-itus/hw05-performance-testing/blob/main/README.md#workflow-under-test-endpoint-option-a)
 
 | Nhóm | API | Điều kiện đúng |
 | --- | --- | --- |

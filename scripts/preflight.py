@@ -36,7 +36,6 @@ EXPECTED_SAMPLERS = {
 }
 REQUIRED = (
     "README.md",
-    "TASKS.md",
     "23120262_Report.md",
     "git-commit-log.txt",
     "ai-audit/AI-Audit-Report.md",
@@ -45,16 +44,24 @@ REQUIRED = (
     "ai-audit/[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md",
     "ai-audit/[AI-04] - FIT@HCMUS - AI Reflective Statement_Vn.md",
     "ai-audit/[AI-05] - FIT@HCMUS - AI Privacy Checklist_Vn.md",
+    "ai-audit/signature.png",
     "docs/continuous-performance-testing.md",
-    "docs/demo-video.md",
     "evidence/continuous-performance-testing.png",
     "evidence/dxdiag-playwright.png",
+    "evidence/agent-skill-demo/smoke.jtl",
+    "evidence/agent-skill-demo/run.json",
+    "evidence/agent-skill-demo/resources.csv",
     ".agents/skills/api-performance-testing/SKILL.md",
     ".agents/skills/api-performance-testing/references/order-workflow.md",
 )
 REMOVED_ANALYSIS = ("AI-Analysis-Draft.md", "AI-Analysis-Review.md")
 MARKDOWN_LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 FENCED_CODE = re.compile(r"```.*?```", flags=re.DOTALL)
+VIDEO_ROW = re.compile(r"^\| Video \|([^\n]+)\|$", flags=re.MULTILINE)
+YOUTUBE_VIDEO_ID = re.compile(
+    r"https://(?:youtu\.be/|www\.youtube\.com/watch\?v=)"
+    r"([A-Za-z0-9_-]{11})(?=$|[\s?&)>])"
+)
 
 
 class Check:
@@ -162,14 +169,22 @@ def check_critique(result):
     result.details["ai_critique_words"] = count
 
 
-def check_pending(result):
-    combined = "\n".join(
-        (ROOT / name).read_text(encoding="utf-8")
-        for name in ("README.md", "TASKS.md", "23120262_Report.md")
-    )
-    result.warn("YouTube" in combined and "Chờ" in combined,
-                "Video placeholder is not clearly present")
-    result.warn("Moodle" in combined, "Moodle deadline or limit reminder is missing")
+def check_demo_video(result):
+    videos = {}
+    for name in ("README.md", "23120262_Report.md"):
+        source = ROOT / name
+        if not source.is_file():
+            continue
+        row = VIDEO_ROW.search(source.read_text(encoding="utf-8"))
+        ids = set(YOUTUBE_VIDEO_ID.findall(row.group(1))) if row else set()
+        result.require(len(ids) == 1, f"{name} needs a YouTube demo link in the Video row")
+        if len(ids) == 1:
+            videos[name] = ids.pop()
+
+    if len(videos) == 2:
+        result.require(len(set(videos.values())) == 1,
+                       "README.md and the report link to different demo videos")
+    result.details["demo_videos"] = videos
 
 
 def main():
@@ -182,7 +197,7 @@ def main():
     check_runs(result)
     check_links(result)
     check_critique(result)
-    check_pending(result)
+    check_demo_video(result)
     payload = {
         "status": "pass" if not result.errors else "fail",
         "errors": result.errors,
@@ -200,6 +215,7 @@ def main():
         print(f"plans: {len(result.details.get('plans', {}))}")
         print(f"runs: {len(result.details.get('runs', {}))}")
         print(f"AI Critique words: {result.details.get('ai_critique_words', 0)}")
+        print(f"demo video links: {len(result.details.get('demo_videos', {}))}")
     return 0 if not result.errors else 1
 
 

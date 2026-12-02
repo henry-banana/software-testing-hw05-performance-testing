@@ -22,7 +22,7 @@ def digest(handle):
 
 
 def collect(pdfs=None, require_pdfs=False):
-    explicit = ("README.md", "TASKS.md", "23120262_Report.md", "git-commit-log.txt",
+    explicit = ("README.md", "23120262_Report.md", "git-commit-log.txt",
                 "results/README.md")
     files = {name: ROOT / name for name in explicit}
     folders = (
@@ -52,6 +52,11 @@ def collect(pdfs=None, require_pdfs=False):
         raw = run / f"{scenario}.jtl"
         with raw.open("rb") as handle:
             raw_hashes[raw.relative_to(ROOT).as_posix()] = digest(handle)
+
+    demo_jtl = "evidence/agent-skill-demo/smoke.jtl"
+    if demo_jtl in files:
+        with files[demo_jtl].open("rb") as handle:
+            raw_hashes[demo_jtl] = digest(handle)
 
     pdf_paths = [] if pdfs is None else sorted(pdfs.glob("*.pdf"))
     if require_pdfs and len(pdf_paths) != 6:
